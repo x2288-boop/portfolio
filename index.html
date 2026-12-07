@@ -1042,7 +1042,7 @@ const toContact=()=>{const el=document.getElementById('contact');if(el)el.scroll
     titleEl.textContent=info.title;
     catEl.textContent=info.cat;
     video.src=info.src;
-    video.setAttribute('controls','');
+    // 不用原生 controls：自定义底栏（含倍速）由 video-controls.js 提供
     if(window.__initVideoRate)window.__initVideoRate();
     modal.classList.add('active');
     const p=video.play();if(p&&p.catch)p.catch(()=>{});

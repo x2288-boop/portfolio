@@ -329,6 +329,7 @@ body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opa
 .v-modal-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:14px}
 .v-modal-title{font-family:var(--serif);font-size:clamp(17px,2.4vw,22px);color:var(--paper);font-weight:700;letter-spacing:.01em}
 .v-modal-cat{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--accent);white-space:nowrap}
+.v-modal .vmv{position:relative}
 .v-modal video{width:100%;max-height:78vh;display:block;background:#000;border:1px solid var(--rule-strong);border-radius:8px;box-shadow:0 30px 90px rgba(0,0,0,.6)}
 .v-modal-close{position:absolute;top:max(20px,3vh);right:max(20px,3vw);font-size:32px;color:var(--muted);cursor:pointer;line-height:1;z-index:2;transition:color .2s}
 .v-modal-close:hover{color:var(--accent)}
@@ -866,6 +867,7 @@ body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opa
   </div>
 </section>
 
+<script src="assets/video-controls.js"></script>
 <script>
 /* masthead 滚动态 */
 const mh=document.getElementById('mast');
@@ -1018,7 +1020,7 @@ const toContact=()=>{const el=document.getElementById('contact');if(el)el.scroll
   modal.innerHTML='<span class="v-modal-close">&times;</span>'+
     '<div class="v-modal-inner">'+
       '<div class="v-modal-head"><span class="v-modal-title"></span><span class="v-modal-cat"></span></div>'+
-      '<video playsinline webkit-playsinline preload="none"></video>'+
+      '<div class="vmv"><video playsinline webkit-playsinline preload="none"></video></div>'+
       '<div class="v-modal-hint">按 ESC 或点击空白处关闭 · 关闭后自动停止播放</div>'+
     '</div>';
   document.body.appendChild(modal);
@@ -1041,6 +1043,7 @@ const toContact=()=>{const el=document.getElementById('contact');if(el)el.scroll
     catEl.textContent=info.cat;
     video.src=info.src;
     video.setAttribute('controls','');
+    if(window.__initVideoRate)window.__initVideoRate();
     modal.classList.add('active');
     const p=video.play();if(p&&p.catch)p.catch(()=>{});
   }

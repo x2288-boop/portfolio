@@ -551,7 +551,7 @@ const GALLERIES={
 };
 // 云游小河 IP 图片画廊
 const IP_GALLERY={
-  img:'assets/yunyou-xiaohe/yunyou-main-poster.jpg',title:'云游小河 · 文旅 IP 视觉设定',type:'原创 IP',
+  img:'assets/yunyou-xiaohe/yunyou-extra-01.jpg',title:'云游小河 · 文旅 IP 视觉设定',type:'原创 IP',
   role:'角色三视图 / 表情设定 / 世界观场景 / 应用延展',
   images:['assets/yunyou-xiaohe/yunyou-main-poster.jpg','assets/yunyou-xiaohe/yunyou-character-sheet.jpg','assets/yunyou-xiaohe/yunyou-expressions.jpg','assets/yunyou-xiaohe/yunyou-relations.jpg','assets/yunyou-xiaohe/yunyou-behavior.jpg','assets/yunyou-xiaohe/yunyou-worldview-scene.jpg','assets/yunyou-xiaohe/yunyou-application.jpg','assets/yunyou-xiaohe/yunyou-extra-01.jpg','assets/yunyou-xiaohe/yunyou-extra-02.jpg','assets/yunyou-xiaohe/yunyou-extra-03.jpg','assets/yunyou-xiaohe/yunyou-extra-04.jpg','assets/yunyou-xiaohe/yunyou-extra-05.jpg']
 };
@@ -623,9 +623,13 @@ function blockLabel(n,title,count){
   const w1=document.createElement('div');w1.className='wf reveal';
   w1.innerHTML='<div class="wf-head"><h3>融图打光工作流</h3><p>让产品自然融入真实场景，并重建统一光照，解决 AI 生成图「贴上去」的违和感。</p></div>'+
     '<div class="wf-item"><div class="wf-pair">'+
-      '<figure><img src="assets/comfy-ic-light/before-coffee.jpg" loading="lazy"><figcaption>输入 · 原始素材</figcaption></figure>'+
-      '<figure><img src="assets/comfy-ic-light/after-coffee.jpg" loading="lazy"><figcaption>输出 · 融图结果</figcaption></figure>'+
-    '</div><div class="cap"><h4>咖啡机场景融图</h4><p>产品与场景光影统一，边缘自然过渡。</p></div></div>'+
+      '<figure><img src="assets/comfy-ic-light/before-coffee.jpg" loading="lazy"><figcaption>咖啡机 · 输入</figcaption></figure>'+
+      '<figure><img src="assets/comfy-ic-light/after-coffee.jpg" loading="lazy"><figcaption>咖啡机 · 融图</figcaption></figure>'+
+      '<figure><img src="assets/comfy-ic-light/before-chair.jpg" loading="lazy"><figcaption>椅类 · 输入</figcaption></figure>'+
+      '<figure><img src="assets/comfy-ic-light/after-chair.jpg" loading="lazy"><figcaption>椅类 · 融图</figcaption></figure>'+
+      '<figure><img src="assets/comfy-ic-light/before-car.jpg" loading="lazy"><figcaption>车载 · 输入</figcaption></figure>'+
+      '<figure><img src="assets/comfy-ic-light/after-car.jpg" loading="lazy"><figcaption>车载 · 融图</figcaption></figure>'+
+    '</div><div class="cap"><h4>咖啡机 / 椅类 / 车载 · 三组场景融图</h4><p>产品与场景光影统一，边缘自然过渡，多品类复用。</p></div></div>'+
     '<div class="wf-flow"><div class="flow-row"><div class="k">输入</div><div class="v">产品图 + 场景参考</div></div>'+
       '<div class="flow-row"><div class="k">处理</div><div class="v">主体抠取 / 透视匹配 / 光照重建 / 色调统一</div></div>'+
       '<div class="flow-row"><div class="k">输出</div><div class="v">可直接用于投放的场景合成图</div></div>'+

@@ -80,7 +80,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 .hero-title{font-size:clamp(52px,9vw,118px);font-weight:700;line-height:1.02;letter-spacing:-.035em;color:var(--paper);margin-bottom:26px}
 .hero-title .l2{display:block;color:var(--muted)}
 .hero-role{font-size:clamp(17px,2.2vw,24px);color:var(--paper);font-weight:500;margin-bottom:14px}
-.hero-role .en{font-family:var(--mono);font-size:13px;color:var(--faint);font-weight:400;letter-spacing:.12em;margin-left:12px}
+.hero-role .sub{font-size:13px;color:var(--faint);font-weight:400;letter-spacing:.06em;margin-left:12px}
 .hero-intro{font-size:14.5px;color:var(--muted);max-width:52ch;line-height:1.9}
 .hero-tags{display:flex;flex-wrap:wrap;gap:0;margin-top:30px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .hero-tags span{font-family:var(--mono);font-size:12px;color:var(--muted);padding:13px 0;margin-right:26px;letter-spacing:.02em}
@@ -132,12 +132,13 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 .feature .work-meta .role{max-width:60ch;margin-top:0}
 @media(max-width:860px){.feature .work-media img{aspect-ratio:16/10}}
 
-/* 双列 / 三列 / 四列 */
+/* 双列 / 三列 / 四列 / 不对称五列 */
 .span6{grid-column:span 6}
+.span5{grid-column:span 5}
 .span4{grid-column:span 4}
 .span3{grid-column:span 3}
-@media(max-width:1100px){.span3{grid-column:span 6}}
-@media(max-width:860px){.span6,.span4,.span3{grid-column:1/13}}
+@media(max-width:1100px){.span3,.span5{grid-column:span 6}}
+@media(max-width:860px){.span6,.span5,.span4,.span3{grid-column:1/13}}
 
 /* 分块小标题 */
 .block-label{grid-column:1/13;display:flex;align-items:center;gap:18px;margin:64px 0 26px}
@@ -202,6 +203,13 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 .cap-item ul{list-style:none}
 .cap-item li{font-size:13px;color:var(--muted);padding:6px 0;line-height:1.65}
 .cap-item .tools{font-family:var(--mono);font-size:10.5px;color:var(--faint);margin-top:14px;letter-spacing:.03em;line-height:1.7}
+.cap-item .cap-works{margin-top:16px;padding-top:14px;border-top:1px solid var(--rule)}
+.cap-item .cap-works .ck{font-size:11px;color:var(--faint);letter-spacing:.06em;display:block;margin-bottom:8px}
+.cap-item .cap-works button{display:inline-block;background:transparent;border:1px solid var(--rule-2);color:var(--muted);
+  font-family:var(--sans);font-size:12px;padding:5px 11px;margin:0 7px 7px 0;cursor:pointer;transition:.2s}
+.cap-item .cap-works button:hover{border-color:var(--paper);color:var(--bg);background:var(--paper)}
+.cap-item .cap-works a{display:inline-block;font-size:12px;color:var(--muted);border-bottom:1px solid var(--rule-2);padding-bottom:2px;margin-right:14px;transition:.2s}
+.cap-item .cap-works a:hover{color:var(--paper);border-color:var(--paper)}
 @media(max-width:860px){.cap-lead .big{grid-column:1/13}.cap-lead .note{grid-column:1/13;margin-top:18px}.cap-item{grid-column:1/13}}
 
 /* ============ 关于 ============ */
@@ -323,7 +331,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
       <a href="#workflow">AI 工作流</a>
       <a href="#skills">专业能力</a>
       <a href="#about">关于我</a>
-      <a href="#contact">联系</a>
+      <a href="#contact">联系方式</a>
     </nav>
     <a class="mh-mail" href="#contact">联系我</a>
   </div>
@@ -333,22 +341,22 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 <section class="hero" id="top">
   <div class="hero-frame"><img src="assets/haiyanzhi-cover.jpg" alt=""></div>
   <div class="wrap">
-    <div class="hero-kicker">PORTFOLIO · 2026</div>
+    <div class="hero-kicker">个人作品集 · 2026</div>
     <h1 class="hero-title">让创意<span class="l2">成为影像。</span></h1>
-    <div class="hero-role">AIGC 视觉创作者 <span class="en">/ AI VIDEO &amp; COMMERCIAL</span></div>
-    <p class="hero-intro">从创意策划、分镜脚本、视觉资产，到 AI 生成、后期剪辑与最终交付，覆盖内容生产的完整链路。专注 AI 视频创作、商业广告制作与创意视觉设计。</p>
+    <div class="hero-role">AIGC 视觉创作者 <span class="sub">/ AI 视频与商业广告</span></div>
+    <p class="hero-intro">专注 AI 视频创作、商业广告制作与创意视觉设计，参与创意策划、分镜脚本、视觉资产、AI 生成、后期剪辑与交付各环节。</p>
     <div class="hero-tags">
       <span>AI 视频创作</span><span>商业广告</span><span>创意视觉设计</span><span>AI 影像短片</span><span>AI 工作流搭建</span><span>视频后期</span>
     </div>
     <div class="hero-reel">
-      <img src="assets/coffee-tvc/coffee-cover-card.jpg" alt="咖啡机商业广告片">
+      <img src="assets/mojing-tvc/cover-card.jpg" alt="墨镜商业广告片">
       <div class="hero-reel-ct">
-        <div class="t">咖啡机 · 商业广告片</div>
-        <div class="s">SELECTED WORK · 商业 TVC</div>
+        <div class="t">墨镜 · 商业广告片</div>
+        <div class="s">精选作品 · 商业 TVC</div>
       </div>
     </div>
   </div>
-  <div class="scroll-hint">向下浏览 / SCROLL<span class="arrow"></span></div>
+  <div class="scroll-hint">向下浏览<span class="arrow"></span></div>
 </section>
 
 <!-- ============ 精选作品 ============ -->
@@ -356,7 +364,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-idx">01</div>
-      <div class="sec-ttl"><span class="sec-kicker">Selected Works</span><h2>精选作品</h2></div>
+      <div class="sec-ttl"><h2>精选作品</h2></div>
       <div class="sec-sub">按作品类型与完成度编排。点击作品可原位播放视频，或查看电商套图全组图片。</div>
     </div>
 
@@ -369,7 +377,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-idx">02</div>
-      <div class="sec-ttl"><span class="sec-kicker">AI Workflow</span><h2>AI 工作流</h2></div>
+      <div class="sec-ttl"><h2>AI 工作流</h2></div>
       <div class="sec-sub">以可复用的节点流程解决视觉一致性难题，覆盖产品融图打光与多角度角色资产。</div>
     </div>
     <div class="grid" id="workflowGrid"></div>
@@ -381,7 +389,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-idx">03</div>
-      <div class="sec-ttl"><span class="sec-kicker">Capabilities</span><h2>专业能力</h2></div>
+      <div class="sec-ttl"><h2>专业能力</h2></div>
       <div class="sec-sub">以下能力均以实际项目为基础，聚焦 AI 视觉创作与商业内容交付。</div>
     </div>
     <div class="grid">
@@ -393,31 +401,55 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
         <div class="num">01</div><h3>创意策划</h3>
         <ul><li>商业广告创意构思</li><li>视频内容策划</li><li>视觉创意表达</li><li>分镜脚本设计</li></ul>
         <div class="tools">创意脚本 / 分镜 / 视觉参考</div>
+        <div class="cap-works"><span class="ck">对应作品</span>
+          <button data-open-video="v_coffee">咖啡机 · 商业 TVC</button>
+          <button data-open-video="v_dryer">吹风机 · 信息流</button>
+        </div>
       </div>
       <div class="cap-item reveal">
         <div class="num">02</div><h3>AI 视频制作</h3>
         <ul><li>AI 视频生成</li><li>人物与场景资产设计</li><li>多镜头叙事</li><li>角色与场景一致性控制</li></ul>
-        <div class="tools">Seedance 2.0 / 即梦 / Runway / MiniMax</div>
+        <div class="tools">Seedance 2.0 / 即梦 / MiniMax</div>
+        <div class="cap-works"><span class="ck">对应作品</span>
+          <button data-open-video="v_haiyanzhi">海之言 · TVC</button>
+          <button data-open-video="v_shumao">鼠猫特工 · 短片</button>
+        </div>
       </div>
       <div class="cap-item reveal">
         <div class="num">03</div><h3>视觉设计</h3>
         <ul><li>产品视觉设计</li><li>电商套图与广告视觉</li><li>商业 KV 表达</li><li>画面构图与灯光</li></ul>
-        <div class="tools">ComfyUI / Midjourney / ImageGen / Photoshop</div>
+        <div class="tools">ComfyUI / ImageGen</div>
+        <div class="cap-works"><span class="ck">对应作品</span>
+          <button data-open-gallery="g_lumene">LUMENE · 产品视觉</button>
+          <button data-open-gallery="g_carslan">卡姿兰 · 产品视觉</button>
+        </div>
       </div>
       <div class="cap-item reveal">
         <div class="num">04</div><h3>后期制作</h3>
         <ul><li>视频剪辑</li><li>画面调整</li><li>字幕与音效节奏</li><li>BGM 与成片交付</li></ul>
         <div class="tools">剪映 / FFmpeg / Python</div>
+        <div class="cap-works"><span class="ck">对应作品</span>
+          <button data-open-video="v_dryer">吹风机 · 配音与后期</button>
+          <button data-open-video="v_qingxian">请先填表 · 短片</button>
+        </div>
       </div>
       <div class="cap-item reveal">
         <div class="num">05</div><h3>AI 工作流</h3>
         <ul><li>AI 工具应用</li><li>节点工作流搭建</li><li>视觉一致性控制</li><li>多角度资产制作</li></ul>
         <div class="tools">ComfyUI / WorkBuddy / Coze / AutoGen</div>
+        <div class="cap-works"><span class="ck">对应作品</span>
+          <a href="#workflow">融图打光工作流</a>
+          <a href="#workflow">多角度角色资产</a>
+        </div>
       </div>
       <div class="cap-item reveal">
         <div class="num">06</div><h3>叙事与配音</h3>
         <ul><li>短剧改编</li><li>视觉叙事与节奏</li><li>AI 情感配音</li><li>歌词可视化</li></ul>
         <div class="tools">AI 配音 / 歌词排版 / 网文创作</div>
+        <div class="cap-works"><span class="ck">对应作品</span>
+          <button data-open-video="v_werewolf">狼人预告 · 预告片</button>
+          <button data-open-video="v_yunyou">云游小河 · IP 概念片</button>
+        </div>
       </div>
     </div>
   </div>
@@ -428,19 +460,19 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-idx">04</div>
-      <div class="sec-ttl"><span class="sec-kicker">About</span><h2>关于我</h2></div>
+      <div class="sec-ttl"><h2>关于我</h2></div>
       <div class="sec-sub">职业方向、创作领域与项目经验概览。</div>
     </div>
     <div class="grid">
       <div class="about-grid reveal">
         <div class="about-l">
           <h3>许多<br>AIGC 视觉创作者</h3>
-          <div class="sub">AI VIDEO &amp; COMMERCIAL VISUAL</div>
+          <div class="sub">AI 视频与商业视觉</div>
         </div>
         <div class="about-r">
-          <p>我的创作集中在 <b>AI 视频创作、商业广告制作与创意视觉设计</b>。从产品 TVC、电商信息流、AI 数字人，到动画短片、短剧预告与原创 IP，参与过完整的创意视觉生产链路。</p>
-          <p>我把 AI 当作创作工具而非目的——<b>让作品成为主角，让技术服务于表达</b>。在项目中承担创意构思、分镜规划、视觉资产制作、AI 生成、后期剪辑与最终交付等环节。</p>
-          <p>持续搭建可复用的 AI 工作流，解决角色一致性、融图打光与多角度资产等实际问题，让创意能更稳定地落地为成片。</p>
+          <p>创作方向为 <b>AI 视频创作、商业广告制作与创意视觉设计</b>，项目涵盖产品 TVC、电商信息流、AI 数字人、动画短片、短剧预告与原创 IP 视觉。</p>
+          <p>在项目中承担创意构思、分镜规划、视觉资产制作、AI 生成、后期剪辑与最终交付等环节。</p>
+          <p>同时搭建可复用的 AI 工作流，用于解决角色一致性、产品融图打光与多角度资产制作中的实际问题。</p>
           <div class="about-facts">
             <div><div class="k">创作领域</div><div class="v">AI 视频 · 商业广告 · 创意视觉</div></div>
             <div><div class="k">求职方向</div><div class="v">AI 视频创作 / AIGC 视觉设计</div></div>
@@ -457,7 +489,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 <section class="contact" id="contact">
   <div class="wrap contact-in reveal">
     <div class="contact-l">
-      <div class="k">Contact</div>
+      <div class="k">联系方式</div>
       <h2>期待与你<br>聊聊合作。</h2>
       <p>如果你正在寻找能独立完成 AI 视觉与商业内容创作的伙伴，欢迎联系。</p>
       <a class="contact-mail" href="mailto:x2288@foxmail.com">x2288@foxmail.com <span>↗</span></a>
@@ -468,7 +500,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
       <div class="intent"><div class="k">求职意向</div><div class="v">AI 视频创作 / AIGC 视觉设计师</div></div>
     </div>
   </div>
-  <div class="foot"><span>© 2026 许多 · AIGC 视觉创作者</span><span>让创意，成为影像。</span></div>
+  <div class="foot"><span>© 2026 许多 · AIGC 视觉创作者</span><span>AI 视频创作 · 商业广告 · 创意视觉设计</span></div>
 </section>
 
 <!-- ============ 移动端底栏 ============ -->
@@ -523,9 +555,9 @@ const IP_GALLERY={
   images:['assets/yunyou-xiaohe/yunyou-main-poster.jpg','assets/yunyou-xiaohe/yunyou-character-sheet.jpg','assets/yunyou-xiaohe/yunyou-expressions.jpg','assets/yunyou-xiaohe/yunyou-relations.jpg','assets/yunyou-xiaohe/yunyou-behavior.jpg','assets/yunyou-xiaohe/yunyou-worldview-scene.jpg','assets/yunyou-xiaohe/yunyou-application.jpg','assets/yunyou-xiaohe/yunyou-extra-01.jpg','assets/yunyou-xiaohe/yunyou-extra-02.jpg','assets/yunyou-xiaohe/yunyou-extra-03.jpg','assets/yunyou-xiaohe/yunyou-extra-04.jpg','assets/yunyou-xiaohe/yunyou-extra-05.jpg']
 };
 
-function workCard(o,kind,id){
+function workCard(o,kind,id,spanOverride){
   const el=document.createElement('div');
-  el.className='work reveal '+(o.feature?'feature':(window.__span||'span4'));
+  el.className='work reveal '+(spanOverride||(o.feature?'feature':(window.__span||'span4')));
   el.dataset.kind=kind;el.dataset.id=id;el.setAttribute('role','button');el.setAttribute('tabindex','0');
   el.innerHTML='<div class="work-media"><img src="'+o.img+'" alt="'+o.title+'" loading="lazy">'+
     '<span class="work-badge">'+o.type+'</span>'+
@@ -542,27 +574,47 @@ function blockLabel(n,title,count){
 }
 (function renderWorks(){
   const grid=document.getElementById('worksGrid');
-  // A. 商业广告与产品视觉
-  grid.appendChild(blockLabel('A','商业广告 / 产品视觉',10));
+
+  // A. 商业 TVC 广告（第一视觉重点）—— 海之言全幅主打 + 咖啡机/墨镜/蜡烛不对称
+  grid.appendChild(blockLabel('A','商业 TVC 广告',4));
+  grid.appendChild(workCard(VIDEOS.v_haiyanzhi,'video','v_haiyanzhi','feature'));
+  grid.appendChild(workCard(VIDEOS.v_mojing,'video','v_mojing','span6'));
+  grid.appendChild(workCard(VIDEOS.v_coffee,'video','v_coffee','span3'));
+  grid.appendChild(workCard(VIDEOS.v_candle,'video','v_candle','span3'));
+
+  // B. AI 信息流广告 —— 粘毛滚轮/吹风机/剃须刀排在前，三列与宽幅混排
+  grid.appendChild(blockLabel('B','AI 信息流广告',6));
+  window.__span='span4';
+  ['v_lint','v_dryer','v_razor'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
+  window.__span='span4';
+  ['v_candleFeed','v_cream','v_fan'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
+  // 分组补齐说明：以上 6 件含桌面制冷小风扇，均为 AI 信息流投放素材
+
+  // C. AI 数字人广告 —— 双列
+  grid.appendChild(blockLabel('C','AI 数字人广告',2));
   window.__span='span6';
-  ['v_coffee','v_haiyanzhi'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
-  window.__span='span4';
-  ['v_mojing','v_candle','v_fan'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
-  window.__span='span4';
-  ['g_sanag','g_lumene','g_carslan','g_mijia','g_supor','g_chair'].forEach(id=>grid.appendChild(workCard(GALLERIES[id],'image',id)));
-  // B. AI 影视与短片
-  grid.appendChild(blockLabel('B','AI 影视与短片',3));
-  window.__span='span4';
-  ['v_werewolf','v_qingxian','v_shumao'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
-  // C. 创意项目与原创 IP / 信息流与数字人
-  grid.appendChild(blockLabel('C','创意项目 / 原创 IP',1));
-  window.__span='span6';
-  grid.appendChild(workCard(VIDEOS.v_yunyou,'video','v_yunyou'));
-  grid.appendChild(workCard(IP_GALLERY,'ip','ip'));
+  ['v_dh','v_shampoo'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
+
+  // D. 电商产品视觉 —— 方图为主，穿插宽幅与竖幅制造节奏
+  grid.appendChild(blockLabel('D','电商产品视觉',6));
+  grid.appendChild(workCard(GALLERIES.g_lumene,'image','g_lumene','span5'));
+  grid.appendChild(workCard(GALLERIES.g_carslan,'image','g_carslan','span4'));
+  grid.appendChild(workCard(GALLERIES.g_chair,'image','g_chair','span3'));
+  grid.appendChild(workCard(GALLERIES.g_sanag,'image','g_sanag','span4'));
+  grid.appendChild(workCard(GALLERIES.g_mijia,'image','g_mijia','span4'));
+  grid.appendChild(workCard(GALLERIES.g_supor,'image','g_supor','span4'));
+
+  // E. AI 影视与短片 —— 预告片全幅，短片双列
+  grid.appendChild(blockLabel('E','AI 影视与短片',3));
+  grid.appendChild(workCard(VIDEOS.v_werewolf,'video','v_werewolf','feature'));
+  grid.appendChild(workCard(VIDEOS.v_qingxian,'video','v_qingxian','span6'));
+  grid.appendChild(workCard(VIDEOS.v_shumao,'video','v_shumao','span6'));
+
+  // F. 原创 IP 与创意项目 —— 文旅 IP 宽幅 + 设定画廊 + AI 音乐
+  grid.appendChild(blockLabel('F','原创 IP 与创意项目',4));
+  grid.appendChild(workCard(VIDEOS.v_yunyou,'video','v_yunyou','span6'));
+  grid.appendChild(workCard(IP_GALLERY,'ip','ip','span6'));
   const musicAnchor=document.createElement('div');musicAnchor.id='musicAnchor';musicAnchor.style.gridColumn='1/13';grid.appendChild(musicAnchor);
-  grid.appendChild(blockLabel('D','AI 信息流与数字人',8));
-  window.__span='span3';
-  ['v_lint','v_dryer','v_razor','v_candleFeed','v_cream','v_dh','v_shampoo'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
 })();
 
 (function renderWorkflow(){
@@ -668,6 +720,14 @@ document.querySelectorAll('.music-bar').forEach(bar=>{
   modal.querySelector('.v-modal-close').addEventListener('click',close);
   document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
 })();
+
+/* ================= 能力区「对应作品」按钮 ================= */
+document.querySelectorAll('[data-open-video]').forEach(btn=>{
+  btn.addEventListener('click',()=>openVideo(btn.getAttribute('data-open-video')));
+});
+document.querySelectorAll('[data-open-gallery]').forEach(btn=>{
+  btn.addEventListener('click',()=>openGallery(GALLERIES[btn.getAttribute('data-open-gallery')]));
+});
 
 /* ================= 图片画廊 ================= */
 (function(){

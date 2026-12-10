@@ -104,9 +104,9 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 }
 
 /* ============ 作品通用 ============ */
-.work{position:relative;overflow:hidden;cursor:pointer;border:1px solid var(--rule);background:var(--bg-2);transition:border-color .3s;align-self:start}
+.work{position:relative;overflow:hidden;cursor:pointer;border:1px solid var(--rule);background:var(--bg-2);transition:border-color .3s;display:flex;flex-direction:column}
 .work:hover{border-color:var(--rule-2)}
-.work-media{position:relative;overflow:hidden;background:var(--bg-3)}
+.work-media{position:relative;overflow:hidden;background:var(--bg-3);flex:1 1 auto;min-height:0}
 .work-media img{width:100%;height:100%;object-fit:cover;filter:saturate(1);transition:filter .5s,transform .7s cubic-bezier(.2,.7,.2,1)}
 .work:hover .work-media img{filter:saturate(1.18) brightness(1.06);transform:scale(1.03)}
 .work-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.5),transparent 45%);pointer-events:none}
@@ -116,7 +116,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 .work-play i{width:56px;height:56px;border:1px solid rgba(255,255,255,.7);border-radius:50%;display:flex;align-items:center;justify-content:center;
   font-style:normal;font-size:17px;color:var(--paper);background:rgba(0,0,0,.35);backdrop-filter:blur(3px);transition:.3s}
 .work:hover .work-play i{background:var(--paper);color:var(--bg);transform:scale(1.08)}
-.work-meta{padding:18px 20px 20px;border-top:1px solid var(--rule)}
+.work-meta{padding:18px 20px 20px;border-top:1px solid var(--rule);flex:0 0 auto}
 .work-meta h3{font-size:16.5px;font-weight:600;color:var(--paper);line-height:1.4}
 .work-meta .type{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--faint);margin-top:7px;text-transform:uppercase}
 .work-meta .role{font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.7}
@@ -176,8 +176,11 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 /* ============ 音乐作品 ============ */
 .music-grid{grid-column:1/13;display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .music{position:relative;border:1px solid var(--rule);background:var(--bg-2);overflow:hidden}
-.music-cover{position:relative;overflow:hidden}
-.music-cover img{width:100%;aspect-ratio:16/9;object-fit:cover;filter:saturate(1)}
+.music-cover{position:relative;overflow:hidden;aspect-ratio:16/9;background:var(--bg)}
+.music-cover img{width:100%;height:100%;object-fit:cover;filter:saturate(1);transition:filter .6s ease,transform .6s ease,opacity .6s ease}
+.music.playing .music-cover img{filter:blur(22px) brightness(.35) saturate(.8);transform:scale(1.12)}
+.music-cover::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom,rgba(0,0,0,.28),rgba(0,0,0,.42));opacity:0;transition:opacity .6s;pointer-events:none}
+.music.playing .music-cover::before{opacity:1}
 .music-body{padding:20px 22px 24px}
 .music-body h3{font-size:19px;color:var(--paper);font-weight:600}
 .music-body .type{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:var(--faint);margin-top:6px;text-transform:uppercase}
@@ -188,10 +191,18 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 .music-bar{flex:1;height:2px;background:var(--rule-2);position:relative;cursor:pointer}
 .music-bar span{position:absolute;left:0;top:0;height:100%;width:0;background:var(--paper)}
 .music-time{font-family:var(--mono);font-size:11px;color:var(--muted);white-space:nowrap}
-.lyrics{margin-top:18px;max-height:118px;overflow:auto;border-top:1px solid var(--rule);padding-top:12px;scrollbar-width:none}
+/* 歌词覆盖在封面图内：居中 + 上下渐隐 + 滚动 */
+.lyrics{position:absolute;inset:0;z-index:2;overflow:hidden;scrollbar-width:none;
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
+  padding:0 22px;text-align:center;opacity:0;transition:opacity .6s;pointer-events:none;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 30%,#000 70%,transparent 100%);
+  mask-image:linear-gradient(to bottom,transparent 0%,#000 30%,#000 70%,transparent 100%)}
 .lyrics::-webkit-scrollbar{display:none}
-.lyrics div{font-size:12.5px;color:var(--faint);padding:3px 0;line-height:1.6;transition:color .3s,transform .3s;transform-origin:left center}
-.lyrics div.on{color:var(--accent);font-weight:600;transform:translateX(3px)}
+.music.playing .lyrics{opacity:1}
+.lyric-inner{transition:transform .45s cubic-bezier(.25,.8,.25,1);will-change:transform}
+.lyrics div{flex:0 0 auto;width:100%;font-size:clamp(13px,1.5vw,17px);color:rgba(242,242,242,.34);
+  padding:9px 0;line-height:1.5;letter-spacing:.04em;transition:color .35s,transform .35s,opacity .35s}
+.lyrics div.on{color:#fff;font-weight:600;transform:scale(1.12);text-shadow:0 2px 18px rgba(0,0,0,.9)}
 @media(max-width:860px){.music-grid{grid-template-columns:1fr}}
 
 /* ============ 能力 ============ */
@@ -663,12 +674,12 @@ const SONGS=[
   const box=document.createElement('div');box.className='music-grid reveal';box.id='musicGrid';
   SONGS.forEach(s=>{
     const el=document.createElement('div');el.className='music';
-    el.innerHTML='<div class="music-cover"><img src="'+s.cover+'" alt="'+s.title+'" loading="lazy"></div>'+
+    const lyricHtml=s.lines?'<div class="lyrics" data-lyric="'+s.id+'"><div class="lyric-inner">'+s.lines.map((l,i)=>'<div data-i="'+i+'">'+l.t+'</div>').join('')+'</div></div>':'';
+    el.innerHTML='<div class="music-cover"><img src="'+s.cover+'" alt="'+s.title+'" loading="lazy">'+lyricHtml+'</div>'+
       '<div class="music-body"><h3>'+s.title+'</h3><div class="type">AI 音乐 · 歌词可视化</div>'+
       '<div class="music-ctrl"><button class="music-btn" data-id="'+s.id+'" aria-label="播放">▶</button>'+
       '<div class="music-bar" data-bar="'+s.id+'"><span></span></div>'+
-      '<div class="music-time" data-time="'+s.id+'">00:00</div></div>'+
-      (s.lines?'<div class="lyrics" data-lyric="'+s.id+'">'+s.lines.map((l,i)=>'<div data-i="'+i+'">'+l.t+'</div>').join('')+'</div>':'')+'</div>';
+      '<div class="music-time" data-time="'+s.id+'">00:00</div></div></div>';
     box.appendChild(el);
   });
   anchor.appendChild(box);
@@ -690,19 +701,25 @@ document.querySelectorAll('.music-btn').forEach(btn=>{
       a.__lyricIdx=idx;
       const box=document.querySelector('[data-lyric="'+id+'"]');
       if(box){
-        const kids=box.children;
+        const inner=box.querySelector('.lyric-inner');
+        const kids=inner.children;
         for(let i=0;i<kids.length;i++)kids[i].classList.toggle('on',i===idx);
         const cur=kids[Math.max(0,idx)];
-        if(cur)box.scrollTop=Math.max(0,cur.offsetTop-box.offsetTop-box.clientHeight/2+cur.clientHeight/2);
+        if(cur){
+          // 让当前行垂直居中：inner 上移 (当前行中心 - 容器中心)
+          const delta=cur.offsetTop+cur.offsetHeight/2-box.clientHeight/2;
+          inner.style.transform='translateY('+(-delta)+'px)';
+        }
       }
     }
   });
-  a.addEventListener('ended',()=>{btn.textContent='▶';btn.setAttribute('aria-label','播放');});
+  a.addEventListener('ended',()=>{btn.textContent='▶';btn.setAttribute('aria-label','播放');const card=btn.closest('.music');if(card)card.classList.remove('playing');});
   btn.addEventListener('click',e=>{
     e.preventDefault();
     Object.keys(audios).forEach(k=>{if(k!==id&&!audios[k].paused){audios[k].pause();const b=document.querySelector('.music-btn[data-id="'+k+'"]');if(b){b.textContent='▶';b.setAttribute('aria-label','播放');}}});
-    if(a.paused){const p=a.play();if(p&&p.catch)p.catch(()=>{});btn.textContent='❚❚';btn.setAttribute('aria-label','暂停');}
-    else{a.pause();btn.textContent='▶';btn.setAttribute('aria-label','播放');}
+    const card=btn.closest('.music');
+    if(a.paused){const p=a.play();if(p&&p.catch)p.catch(()=>{});btn.textContent='❚❚';btn.setAttribute('aria-label','暂停');if(card)card.classList.add('playing');}
+    else{a.pause();btn.textContent='▶';btn.setAttribute('aria-label','播放');if(card)card.classList.remove('playing');}
   });
 });
 document.querySelectorAll('.music-bar').forEach(bar=>{

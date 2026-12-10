@@ -127,11 +127,13 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 
 /* 精选主推（全宽电影幅） */
 .feature{grid-column:1/13}
-.feature .work-media img{aspect-ratio:2.2/1}
+.feature .work-media{flex:0 0 auto}
+.feature .work-media img{aspect-ratio:auto;height:auto;width:100%;object-fit:contain;display:block}
+.feature:hover .work-media img{transform:none}
 .feature .work-meta{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .feature .work-meta h3{font-size:clamp(20px,2.6vw,28px)}
 .feature .work-meta .role{max-width:60ch;margin-top:0}
-@media(max-width:860px){.feature .work-media img{aspect-ratio:16/10}}
+@media(max-width:860px){.feature .work-media img{aspect-ratio:auto;height:auto;object-fit:contain}}
 
 /* 双列 / 三列 / 四列 / 不对称五列 */
 .span6{grid-column:span 6}

@@ -1,1158 +1,741 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-page-node-id="uwFsrbFjN3uWYHr6DGCHJs">
-<head data-page-node-id="RJVNi6SQZRtRez7Mvra6pb">
-<meta charset="UTF-8" data-page-node-id="N3oOJUDzcm6TkeGpUYl784">
-<meta name="viewport" content="width=device-width, initial-scale=1.0" data-page-node-id="nZj9GQUqnwEtxGbTljkkDg">
-<meta name="description" content="AIGC 视觉编导与叙事创作者作品集：电商TVC、信息流与数字人、电商套图、AI 短片 / 短剧预告。" data-page-node-id="RhmODmjYC5AGxExfdSUFvH">
-<title>许多 · AIGC 视觉设计师 · 作品集</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23100e0b'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Georgia,serif' fill='%23e8a13a' text-anchor='middle'%3E%E8%AE%B8%3C/text%3E%3C/svg%3E" data-page-node-id="kktQpLliJcGHm4MHj2B91A">
-<meta name="theme-color" content="#100e0b" data-page-node-id="qfUTdh2RE4kjlYIiFSlnZW">
-<meta property="og:type" content="website" data-page-node-id="HJNWcIuTu8IG5RpQUaDnK0">
-<meta property="og:title" content="许多 · AIGC 视觉设计师 · 作品集" data-page-node-id="U5SG2GmEl0NnhHnP4S36kP">
-<meta property="og:description" content="AIGC 视觉编导与叙事创作者作品集：电商TVC、信息流与数字人、电商套图、AI 短片 / 短剧预告。" data-page-node-id="MMKX4bGDpCEXP2UCumc7Zu">
-<meta property="og:image" content="https://558369ea0fad4eb58a86b706caa122fc.app.workbuddy.link/assets/yunyou-xiaohe/yunyou-cover-card.jpg" data-page-node-id="UGvEI0Q3cbzRp8Gm9CyeJ7">
-<link rel="preconnect" href="https://fonts.googleapis.com" data-page-node-id="9xMrK756WHTDciVCAGErVu">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin data-page-node-id="RMPfyOCIKIY6GhZuNj81KD">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" data-page-node-id="Yo7mNp5UBcFl6q9fnTMeeg">
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="许多 · AIGC 视觉创作者。AI 视频创作、商业广告制作、创意视觉设计作品集。">
+<title>许多 · AIGC 视觉创作者 · 作品集</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0a'/%3E%3Ctext x='32' y='45' font-size='38' font-family='sans-serif' font-weight='600' fill='%23f2f2f2' text-anchor='middle'%3E%E8%AE%B8%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#100e0b;          /* 暖墨底，非冷黑 */
-  --bg-2:#16130f;
-  --paper:#ece4d6;       /* 米白文字 */
-  --muted:#9a9183;       /* 暖灰 */
-  --faint:#8a8275;
-  --rule:rgba(236,228,214,.14);
-  --rule-strong:rgba(236,228,214,.28);
-  --accent:#e8a13a;      /* 暖琥珀，非霓虹 */
-  --accent-2:#7fb3a4;    /* 雾青 */
-  --serif:'Noto Serif SC','Fraunces',Georgia,serif;
-  --sans:'Noto Sans SC','Space Grotesk',-apple-system,'PingFang SC',sans-serif;
-  --mono:'Space Grotesk',monospace;
-  --maxw:1080px;
+  --bg:#0a0a0a;
+  --bg-2:#111111;
+  --bg-3:#181818;
+  --paper:#f2f2f2;
+  --text:#d8d8d8;
+  --muted:#8c8c8c;
+  --faint:#5c5c5c;
+  --rule:rgba(255,255,255,.13);
+  --rule-2:rgba(255,255,255,.26);
+  --sans:'Noto Sans SC',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+  --mono:'Inter',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --maxw:1320px;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{background:var(--bg);color:var(--paper);font-family:var(--sans);line-height:1.8;
-  -webkit-font-smoothing:antialiased;font-weight:300;overflow-x:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:400;line-height:1.75;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
-.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--accent)}
-.serif{font-family:var(--serif)}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 40px}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
 
-/* MASTHEAD */
-.masthead{position:sticky;top:0;z-index:50;background:rgba(16,14,11,.7);backdrop-filter:blur(10px);
-  border-bottom:1px solid var(--rule);transition:.3s}
-.masthead.scrolled{background:rgba(16,14,11,.92)}
-.mh-in{max-width:var(--maxw);margin:0 auto;padding:13px 28px;display:flex;align-items:center;justify-content:space-between;
-  font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--muted)}
-.mh-in .nm{color:var(--paper);font-weight:500}
+/* ============ 全局胶片颗粒 ============ */
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
-/* HERO / MANIFESTO — 左右分栏编辑式 */
-.hero{padding:90px 0 52px;position:relative}
-.hero .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.28em;color:var(--accent);text-transform:uppercase;margin-bottom:16px}
-.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:54px;align-items:start;margin-top:30px}
-.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(30px,4.6vw,54px);line-height:1.28;letter-spacing:-.01em;margin:0}
-.hero-subtitle{font-size:15px;color:var(--muted);margin:12px 0 0}
-.hero h1 .hl{color:var(--accent);font-style:italic;font-weight:400}
-.hero-aside{display:flex;flex-direction:column}
-.hero .lead{font-size:clamp(15px,1.7vw,17px);color:var(--muted);font-weight:300;line-height:1.85;margin:0}
-.hero .lead b{color:var(--paper);font-weight:500}
-.hero .tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
-.hero .tags span{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--accent);
-  border:1px solid var(--rule-strong);padding:6px 13px;border-radius:20px;white-space:nowrap}
-.byline{margin-top:34px;font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;color:var(--faint);
-  display:flex;gap:18px;flex-wrap:wrap;align-items:center}
-.byline .av{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));
-  display:inline-block;vertical-align:middle;margin-right:8px}
-.byline .resume{border:1px solid var(--rule-strong);padding:6px 14px;border-radius:100px;color:var(--accent);
-  transition:.2s;margin-left:auto}
-.byline .resume:hover{border-color:var(--accent)}
-@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:28px;align-items:start}.byline .resume{margin-left:0}}
-@media(max-width:480px){.byline{gap:12px}.byline .resume{width:100%;text-align:center}}
+/* ============ 顶栏 ============ */
+.masthead{position:sticky;top:0;z-index:60;background:rgba(10,10,10,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--rule);transition:background .3s}
+.masthead.scrolled{background:rgba(10,10,10,.96)}
+.mh-in{max-width:var(--maxw);margin:0 auto;padding:15px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.mh-brand{font-size:14px;font-weight:600;color:var(--paper);letter-spacing:.02em;white-space:nowrap}
+.mh-brand span{color:var(--faint);font-weight:400;margin-left:8px;font-size:12px}
+.mh-nav{display:flex;gap:28px;font-size:12.5px;color:var(--muted)}
+.mh-nav a{transition:color .2s;white-space:nowrap}
+.mh-nav a:hover,.mh-nav a.active{color:var(--paper)}
+.mh-mail{font-family:var(--mono);font-size:12px;color:var(--paper);border:1px solid var(--rule-2);padding:7px 15px;border-radius:2px;transition:.2s;white-space:nowrap}
+.mh-mail:hover{border-color:var(--paper);background:var(--paper);color:var(--bg)}
+@media(max-width:980px){.mh-nav{display:none}}
 
-/* HERO COLLAGE / 首屏代表作品拼贴（克制版） */
-.hero-collage{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;position:relative;z-index:2}
-.hero-collage a{display:block;overflow:hidden;border-radius:10px;border:1px solid var(--rule);
-  box-shadow:0 8px 24px rgba(0,0,0,.45);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;
-  position:relative;aspect-ratio:16/10}
-.hero-collage a:hover{box-shadow:0 14px 34px rgba(0,0,0,.55)}
-.hero-collage img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
-.hero-collage a:hover img{transform:scale(1.04)}
-.hero-collage a:nth-child(1){transform:rotate(-2.2deg)}
-.hero-collage a:nth-child(2){transform:translateY(14px) rotate(1.2deg)}
-.hero-collage a:nth-child(3){transform:rotate(-1deg)}
-.hero-collage a:hover:nth-child(1){transform:rotate(-2.2deg) translateY(-4px)}
-.hero-collage a:hover:nth-child(2){transform:translateY(10px) rotate(1.2deg)}
-.hero-collage a:hover:nth-child(3){transform:rotate(-1deg) translateY(-4px)}
-.hero-collage .tag{position:absolute;left:10px;bottom:10px;font-family:var(--mono);font-size:12px;font-weight:600;
-  letter-spacing:.1em;text-transform:uppercase;color:#fff;background:rgba(16,14,11,.82);
-  padding:6px 12px;border-radius:100px;border:1px solid rgba(232,161,58,.5);text-shadow:0 1px 2px rgba(0,0,0,.8)}
-@media(max-width:760px){.hero-collage{grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
-  .hero-collage a:nth-child(2){transform:translateY(0) rotate(1.2deg)}
-  .hero-collage a:nth-child(3){display:none}}
-@media(max-width:480px){.hero-collage{grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}.hero-collage a:nth-child(3){display:none}.hero-collage a{border-radius:8px;box-shadow:0 5px 14px rgba(0,0,0,.4)}}
-
-/* 手机首屏紧凑化：压缩文字区，让作品图尽早进入首屏 */
-@media(max-width:680px){
-  .hero{padding:42px 0 28px}
-  .hero .kicker{font-size:10.5px;letter-spacing:.15em;margin-bottom:10px}
-  .hero h1{font-size:33px;line-height:1.52;letter-spacing:.02em}
-  .hero h1 .hl{display:inline-block;margin-bottom:2px}
-  .hero-subtitle{font-size:13.5px;margin:12px 0 0;color:var(--muted)}
-  .hero .lead{font-size:14px;line-height:1.68;margin-top:14px}
-  .hero .lead b{font-weight:500}
-  .hero .tags{margin-top:12px;gap:7px}
-  .hero .tags span{font-size:10.5px;padding:5px 11px}
-  .hero-philosophy{display:none}
-  .byline{margin-top:16px;font-size:11.5px}
-  .byline>span:nth-child(2){display:none}
+/* ============ 通用区块标题 ============ */
+.sec{padding:104px 0;border-top:1px solid var(--rule)}
+.sec-head{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end;margin-bottom:52px}
+.sec-idx{grid-column:1/2;font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.1em;padding-bottom:8px}
+.sec-ttl{grid-column:2/9}
+.sec-kicker{font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--faint);display:block;margin-bottom:14px}
+.sec-ttl h2{font-size:clamp(28px,4vw,46px);font-weight:700;line-height:1.18;color:var(--paper);letter-spacing:-.01em}
+.sec-sub{grid-column:9/13;font-size:13.5px;color:var(--muted);line-height:1.85;padding-bottom:6px}
+@media(max-width:860px){
+  .sec{padding:72px 0}
+  .sec-head{display:block;margin-bottom:36px}
+  .sec-idx{margin-bottom:10px;padding:0}
+  .sec-ttl h2{font-size:30px}
+  .sec-sub{margin-top:14px;font-size:13px}
 }
 
-/* ===== 作品分类筛选（胶囊分类条 + 计数说明行） ===== */
-.filterwrap{display:flex;flex-direction:column;align-items:center;gap:14px;margin:0 0 34px}
-.filterpill-box{display:inline-grid;grid-template-columns:repeat(3,auto);justify-content:center;align-items:center;gap:6px 4px;
-  padding:10px 12px;border-radius:24px;background:rgba(255,255,255,.035);border:1px solid var(--rule)}
-.fpill{font-family:var(--mono);font-size:13px;letter-spacing:.05em;color:var(--muted);
-  background:transparent;border:1px solid transparent;padding:9px 18px;border-radius:100px;cursor:pointer;
-  transition:.22s;white-space:nowrap}
-.fpill:hover{color:var(--paper)}
-.fpill:active{transform:scale(.96)}
-.fpill.active{color:var(--bg);background:linear-gradient(135deg,#f2c069,#e8a13a);font-weight:600;
-  box-shadow:0 4px 18px rgba(232,161,58,.35)}
-.fnote{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;color:var(--faint);text-align:center;padding:0 16px}
-.fnote b{color:var(--paper);font-weight:500}
-@media(max-width:560px){.filterwrap{gap:12px;margin-bottom:28px}.filterpill-box{gap:4px 2px;padding:8px 8px;max-width:100%}.fpill{padding:9px 10px;font-size:12px}.fnote{font-size:11px}}
-
-/* ===== WORKS / 作品卡片网格（参考图式，但保留本站基因） ===== */
-.gallery{padding:14px 0 78px}
-.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:8px}
-@media(max-width:900px){.works-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:540px){.works-grid{grid-template-columns:1fr}}
-@media(min-width:541px){.works-grid.grid2{grid-template-columns:repeat(2,1fr)}}
-/* 筛选结果 ≤2 张卡片时居中展示，避免单侧空旷 */
-.works-grid.few{display:flex;flex-wrap:wrap;justify-content:center;gap:28px}
-.works-grid.few .card{flex:1 1 360px;max-width:420px}
-@media(max-width:540px){.works-grid.few .card{flex:1 1 100%;max-width:100%}}
-.card{background:var(--bg-2);border:1px solid var(--rule);border-radius:6px;overflow:hidden;
-  cursor:pointer;transition:transform .42s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
-.card:hover{transform:translateY(-7px);border-color:var(--accent);box-shadow:0 20px 44px rgba(232,161,58,.18)}
-.card .thumb{position:relative;height:214px;overflow:hidden;display:flex;align-items:flex-start}
-.card .thumb::after{content:"";position:absolute;inset:0;
-  background:linear-gradient(to top,rgba(16,14,11,.55),transparent 58%);pointer-events:none}
-.card .ctag{position:relative;z-index:1;font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.04em;
-  text-transform:uppercase;color:var(--bg);background:var(--accent);padding:6px 12px;margin:14px;
-  border-radius:100px;align-self:flex-start;line-height:1.3}
-.card .fplay{position:absolute;z-index:2;top:50%;left:50%;transform:translate(-50%,-50%) scale(.9);
-  font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--paper);
-  background:rgba(16,14,11,.5);border:1px solid var(--rule-strong);padding:9px 18px;border-radius:100px;
-  backdrop-filter:blur(4px);opacity:0;transition:opacity .35s,transform .35s;pointer-events:none}
-.card:hover .fplay{opacity:1;transform:translate(-50%,-50%) scale(1)}
-.card .cmeta{padding:20px 22px 24px}
-.card .cmeta>.ctitle{margin-top:2px}
-.card .ctitle{font-family:var(--serif);font-weight:700;font-size:clamp(18px,2.1vw,20px);line-height:1.32;margin:8px 0 11px;text-align:center}
-.mplay{display:flex;width:max-content;margin:10px auto 0;align-items:center;gap:7px;padding:8px 22px;font-family:var(--sans);font-size:13px;letter-spacing:.1em;color:var(--accent);background:rgba(232,161,58,.08);border:1px solid rgba(232,161,58,.5);border-radius:100px;cursor:pointer;transition:background .25s,color .25s,transform .15s}
-.mplay:hover{background:rgba(232,161,58,.16)}
-.mplay:active{transform:scale(.96)}
-.mplay.playing{color:#100e0b;background:var(--accent);border-color:var(--accent)}
-.thumb .lyr{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:rgba(16,14,11,.9);color:var(--paper);font-family:var(--sans);font-size:13px;line-height:2.05;text-align:center;padding:20px 22px;opacity:0;visibility:hidden;transform:scale(1.04);transition:opacity .4s,transform .4s,visibility .4s;overflow:hidden}
-.thumb .lyr .lt{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--accent);margin-bottom:10px;letter-spacing:1px;flex-shrink:0}
-.thumb .lyr .lb{flex:1;position:relative;overflow-y:auto;max-height:100%;scroll-behavior:smooth;scrollbar-width:none;-ms-overflow-style:none}
-.thumb .lyr .lb::-webkit-scrollbar{display:none}
-.thumb .lyr .lrow{opacity:.42;transform:scale(.96);transition:opacity .35s,transform .35s;padding:1px 0;transform-origin:center}
-.thumb .lyr .lrow.active{opacity:1;transform:scale(1.05);color:var(--accent);font-weight:600}
-.thumb .lyr .lrow.tag{opacity:.6;color:var(--accent);font-size:12px;letter-spacing:2px;margin-top:6px}
-.card.show-lyr .lyr{opacity:1;visibility:visible;transform:scale(1)}
-.card.show-lyr .ctag,.card.show-lyr .fplay{opacity:0}
-.card .csum{color:var(--muted);font-size:13.5px;font-weight:300;line-height:1.75;max-height:0;opacity:0;overflow:hidden;transition:max-height .35s ease,opacity .3s,margin .35s;text-align:center}
-.card:hover .csum{max-height:80px;opacity:1;margin-bottom:6px}
-.card .ctags{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px;justify-content:center}
-
-/* 首页动态极光背景 */
-.bg-aurora{position:fixed;inset:-18% -12%;z-index:-2;pointer-events:none;
-  background:
-    radial-gradient(38% 30% at 18% 24%, rgba(232,161,58,.18), transparent 60%),
-    radial-gradient(34% 28% at 80% 16%, rgba(127,179,164,.13), transparent 60%),
-    radial-gradient(42% 34% at 64% 74%, rgba(176,118,205,.11), transparent 62%),
-    radial-gradient(30% 26% at 28% 82%, rgba(232,161,58,.11), transparent 60%);
-  filter:blur(34px) saturate(1.1);
-  animation:auroraShift 24s ease-in-out infinite alternate}
-@keyframes auroraShift{
-  0%{transform:translate3d(0,0,0) scale(1)}
-  50%{transform:translate3d(2.2%,-1.6%,0) scale(1.06)}
-  100%{transform:translate3d(-2%,1.6%,0) scale(1.03)}
-}
-@media (prefers-reduced-motion: reduce){.bg-aurora{animation:none}}
-.card .ctags span{font-family:var(--mono);font-size:10.5px;letter-spacing:.03em;color:var(--muted);
-  border:1px solid var(--rule-strong);padding:4px 10px;border-radius:100px;white-space:nowrap}
-
-/* CAPABILITIES INDEX */
-.cap{padding:78px 0 64px;border-top:1px solid var(--rule)}
-.cap-wrap{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:60px 90px;align-items:start}
-.cap-label{font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--faint);margin-bottom:28px}
-.cap-personal .cap-name{font-family:var(--serif);font-size:clamp(28px,3.2vw,42px);font-weight:700;line-height:1.15;margin-bottom:10px}
-.cap-personal .cap-role{font-family:var(--serif);font-size:clamp(16px,1.6vw,20px);color:var(--paper);margin-bottom:28px}
-.cap-fields{list-style:none;padding:0;margin:0 0 36px;display:grid;gap:8px}
-.cap-fields li{font-size:14.5px;color:var(--muted);font-weight:300}
-.cap-pipeline-label{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);margin-bottom:10px}
-.cap-pipeline{font-size:14px;color:var(--muted);font-weight:300;line-height:1.9;margin-bottom:36px}
-.cap-contact-mini{display:grid;gap:10px;font-size:12.5px;color:var(--muted)}
-.cap-contact-mini span{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin-right:10px;display:inline-block;min-width:50px}
-.cap-list{display:grid;gap:0}
-.cap-item{display:grid;grid-template-columns:48px 1fr;gap:18px;padding:24px 0;border-bottom:1px solid var(--rule)}
-.cap-item:first-child{padding-top:0}
-.cap-item:last-child{border-bottom:none}
-.cap-num{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.05em;padding-top:4px}
-.cap-item-title{font-family:var(--serif);font-size:clamp(18px,2vw,22px);font-weight:700;margin-bottom:8px}
-.cap-item-desc{font-size:13.5px;color:var(--muted);font-weight:300;line-height:1.7}
-.cap-tools{font-family:var(--mono);font-size:11px;letter-spacing:.03em;color:var(--faint);margin-top:9px;font-weight:300}
-.cap-bottom{margin-top:56px}
-@media(max-width:900px){
-  .cap-wrap{grid-template-columns:1fr;gap:48px}
-  .cap-personal{border-bottom:1px solid var(--rule);padding-bottom:48px}
-}
-@media(max-width:480px){
-  .cap-item{grid-template-columns:36px 1fr;gap:14px}
+/* ============ HERO 首屏 ============ */
+.hero{padding:96px 0 0;position:relative;overflow:hidden}
+.hero-frame{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hero-frame img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.28) contrast(1.1);opacity:.5}
+.hero-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.72) 0%,rgba(10,10,10,.55) 40%,var(--bg) 96%)}
+.hero .wrap{position:relative;z-index:1}
+.hero-kicker{font-family:var(--mono);font-size:11px;letter-spacing:.28em;color:var(--muted);text-transform:uppercase;margin-bottom:34px;
+  display:flex;align-items:center;gap:14px}
+.hero-kicker::before{content:"";width:38px;height:1px;background:var(--faint)}
+.hero-title{font-size:clamp(52px,9vw,118px);font-weight:700;line-height:1.02;letter-spacing:-.035em;color:var(--paper);margin-bottom:26px}
+.hero-title .l2{display:block;color:var(--muted)}
+.hero-role{font-size:clamp(17px,2.2vw,24px);color:var(--paper);font-weight:500;margin-bottom:14px}
+.hero-role .en{font-family:var(--mono);font-size:13px;color:var(--faint);font-weight:400;letter-spacing:.12em;margin-left:12px}
+.hero-intro{font-size:14.5px;color:var(--muted);max-width:52ch;line-height:1.9}
+.hero-tags{display:flex;flex-wrap:wrap;gap:0;margin-top:30px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.hero-tags span{font-family:var(--mono);font-size:12px;color:var(--muted);padding:13px 0;margin-right:26px;letter-spacing:.02em}
+.hero-tags span::before{content:"·";color:var(--faint);margin-right:26px}
+.hero-tags span:first-child::before{content:none;margin:0}
+.hero-reel{margin-top:56px;position:relative}
+.hero-reel img{width:100%;aspect-ratio:2.35/1;object-fit:cover;filter:grayscale(1) contrast(1.05) brightness(.9)}
+.hero-reel-ct{position:absolute;left:0;bottom:0;padding:16px 20px;background:rgba(10,10,10,.82);border-top:1px solid var(--rule-2);border-right:1px solid var(--rule-2)}
+.hero-reel-ct .t{font-size:14px;color:var(--paper);font-weight:500}
+.hero-reel-ct .s{font-family:var(--mono);font-size:10.5px;color:var(--faint);letter-spacing:.14em;margin-top:3px}
+.scroll-hint{text-align:center;padding:44px 0 30px;font-family:var(--mono);font-size:10.5px;letter-spacing:.24em;color:var(--faint)}
+.scroll-hint .arrow{display:block;margin:8px auto 0;width:1px;height:34px;background:linear-gradient(var(--faint),transparent)}
+@media(max-width:860px){
+  .hero{padding-top:64px}
+  .hero-title{font-size:clamp(46px,13vw,72px)}
+  .hero-tags span{margin-right:18px;font-size:11px}
+  .hero-tags span::before{margin-right:18px}
+  .hero-reel{margin-top:40px}
+  .hero-reel img{aspect-ratio:16/10}
 }
 
-/* COLOPHON / CONTACT */
-.colophon{padding:84px 0 40px;text-align:center;border-top:1px solid var(--rule)}
-.colophon .eyebrow{margin-bottom:18px;display:block}
-.colophon h2{font-family:var(--serif);font-weight:700;font-size:clamp(24px,4vw,36px);line-height:1.2;margin-bottom:18px}
-.colophon p{color:var(--muted);max-width:46ch;margin:0 auto 30px;font-weight:300}
-.crow{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
-.clink{font-family:var(--mono);font-size:13px;padding:10px 18px;border:1px solid var(--rule-strong);border-radius:100px;
-  transition:.2s;color:var(--paper);display:inline-flex;align-items:center;gap:8px}
-.clink:hover{border-color:var(--accent);color:var(--accent)}
-.clink .ci{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);border-right:1px solid var(--rule);padding-right:8px}
-.qr{width:108px;height:108px;margin:0 auto 14px;border-radius:6px;
-  background:repeating-conic-gradient(var(--paper) 0 25%,var(--bg-2) 0 50%) 50%/14px 14px;border:1px solid var(--rule-strong)}
-.qr span{display:flex;align-items:center;justify-content:center;height:100%;font-size:10px;color:var(--muted);
-  background:rgba(16,14,11,.72);font-family:var(--mono)}
-.imprint{margin-top:46px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--faint);
-  border-top:1px solid var(--rule);padding-top:24px}
+/* ============ 作品通用 ============ */
+.work{position:relative;overflow:hidden;cursor:pointer;border:1px solid var(--rule);background:var(--bg-2);transition:border-color .3s}
+.work:hover{border-color:var(--rule-2)}
+.work-media{position:relative;overflow:hidden;background:var(--bg-3)}
+.work-media img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .5s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.work:hover .work-media img{filter:grayscale(.15);transform:scale(1.03)}
+.work-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.5),transparent 45%);pointer-events:none}
+.work-badge{position:absolute;top:14px;left:14px;z-index:2;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--paper);background:rgba(10,10,10,.78);border:1px solid var(--rule-2);padding:5px 10px}
+.work-play{position:absolute;inset:0;z-index:3;display:flex;align-items:center;justify-content:center}
+.work-play i{width:56px;height:56px;border:1px solid rgba(255,255,255,.7);border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-style:normal;font-size:17px;color:var(--paper);background:rgba(0,0,0,.35);backdrop-filter:blur(3px);transition:.3s}
+.work:hover .work-play i{background:var(--paper);color:var(--bg);transform:scale(1.08)}
+.work-meta{padding:18px 20px 20px;border-top:1px solid var(--rule)}
+.work-meta h3{font-size:16.5px;font-weight:600;color:var(--paper);line-height:1.4}
+.work-meta .type{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--faint);margin-top:7px;text-transform:uppercase}
+.work-meta .role{font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.7}
+.ratio-wide{aspect-ratio:16/9}
+.ratio-cine{aspect-ratio:2.1/1}
+.ratio-square{aspect-ratio:1/1}
+.ratio-tall{aspect-ratio:4/5}
 
-/* reveal — 仅在 JS 可用时隐藏，避免脚本失效导致正文空白 */
-.js .reveal{opacity:0;transform:translateY(22px);transition:.7s cubic-bezier(.2,.7,.2,1)}
-.js .reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+/* 精选主推（全宽电影幅） */
+.feature{grid-column:1/13}
+.feature .work-media img{aspect-ratio:2.2/1}
+.feature .work-meta{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.feature .work-meta h3{font-size:clamp(20px,2.6vw,28px)}
+.feature .work-meta .role{max-width:60ch;margin-top:0}
+@media(max-width:860px){.feature .work-media img{aspect-ratio:16/10}}
 
-/* print — HR 常打印 / 存 PDF */
+/* 双列 / 三列 / 四列 */
+.span6{grid-column:span 6}
+.span4{grid-column:span 4}
+.span3{grid-column:span 3}
+@media(max-width:1100px){.span3{grid-column:span 6}}
+@media(max-width:860px){.span6,.span4,.span3{grid-column:1/13}}
+
+/* 分块小标题 */
+.block-label{grid-column:1/13;display:flex;align-items:center;gap:18px;margin:64px 0 26px}
+.block-label:first-child{margin-top:0}
+.block-label .n{font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.1em}
+.block-label h3{font-size:19px;font-weight:600;color:var(--paper)}
+.block-label .line{flex:1;height:1px;background:var(--rule)}
+.block-label .cnt{font-family:var(--mono);font-size:11px;color:var(--faint)}
+
+/* ============ AI 工作流 ============ */
+.wf{grid-column:1/13;display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-bottom:64px}
+.wf:last-child{margin-bottom:0}
+.wf-head{grid-column:1/13;margin-bottom:6px}
+.wf-head h3{font-size:22px;color:var(--paper);font-weight:600}
+.wf-head p{font-size:13px;color:var(--muted);margin-top:8px;max-width:64ch}
+.wf-item{grid-column:span 6}
+.wf-pair{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--rule)}
+.wf-pair figure{background:var(--bg);position:relative}
+.wf-pair img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:grayscale(1)}
+.wf-pair figcaption{position:absolute;left:10px;bottom:10px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;
+  color:var(--paper);background:rgba(0,0,0,.72);padding:4px 9px}
+.wf-item .cap{padding:14px 2px 0}
+.wf-item .cap h4{font-size:15px;color:var(--paper);font-weight:600}
+.wf-item .cap p{font-size:12.5px;color:var(--muted);margin-top:7px;line-height:1.7}
+.wf-flow{grid-column:span 6;display:flex;flex-direction:column;justify-content:center;gap:0}
+.flow-row{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:15px 0;border-bottom:1px solid var(--rule);align-items:center}
+.flow-row:last-child{border-bottom:none}
+.flow-row .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:var(--faint);text-transform:uppercase}
+.flow-row .v{font-size:13px;color:var(--text)}
+.wf-wide{grid-column:1/13}
+.wf-wide img{width:100%;aspect-ratio:2.4/1;object-fit:cover;filter:grayscale(1)}
+@media(max-width:860px){.wf-item,.wf-flow{grid-column:1/13}}
+
+/* ============ 音乐作品 ============ */
+.music-grid{grid-column:1/13;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.music{position:relative;border:1px solid var(--rule);background:var(--bg-2);overflow:hidden}
+.music-cover{position:relative;overflow:hidden}
+.music-cover img{width:100%;aspect-ratio:16/9;object-fit:cover;filter:grayscale(1)}
+.music-body{padding:20px 22px 24px}
+.music-body h3{font-size:19px;color:var(--paper);font-weight:600}
+.music-body .type{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:var(--faint);margin-top:6px;text-transform:uppercase}
+.music-ctrl{display:flex;align-items:center;gap:14px;margin-top:18px}
+.music-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--rule-2);background:transparent;color:var(--paper);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:14px;flex-shrink:0;transition:.2s}
+.music-btn:hover{border-color:var(--paper);background:var(--paper);color:var(--bg)}
+.music-bar{flex:1;height:2px;background:var(--rule-2);position:relative;cursor:pointer}
+.music-bar span{position:absolute;left:0;top:0;height:100%;width:0;background:var(--paper)}
+.music-time{font-family:var(--mono);font-size:11px;color:var(--muted);white-space:nowrap}
+.lyrics{margin-top:18px;max-height:118px;overflow:auto;border-top:1px solid var(--rule);padding-top:12px;scrollbar-width:none}
+.lyrics::-webkit-scrollbar{display:none}
+.lyrics div{font-size:12.5px;color:var(--faint);padding:3px 0;transition:.3s;line-height:1.6}
+.lyrics div.on{color:var(--paper);font-weight:500}
+@media(max-width:860px){.music-grid{grid-template-columns:1fr}}
+
+/* ============ 能力 ============ */
+.cap-lead{grid-column:1/13;display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-bottom:24px}
+.cap-lead .big{grid-column:1/8;font-size:clamp(24px,3.6vw,40px);line-height:1.45;color:var(--paper);font-weight:500;letter-spacing:-.01em}
+.cap-lead .note{grid-column:9/13;font-size:13px;color:var(--muted);line-height:1.9;align-self:end}
+.cap-item{grid-column:span 4;border-top:1px solid var(--rule-2);padding:24px 0 8px}
+.cap-item .num{font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.1em}
+.cap-item h3{font-size:20px;color:var(--paper);font-weight:600;margin:12px 0 14px}
+.cap-item ul{list-style:none}
+.cap-item li{font-size:13px;color:var(--muted);padding:6px 0;line-height:1.65}
+.cap-item .tools{font-family:var(--mono);font-size:10.5px;color:var(--faint);margin-top:14px;letter-spacing:.03em;line-height:1.7}
+@media(max-width:860px){.cap-lead .big{grid-column:1/13}.cap-lead .note{grid-column:1/13;margin-top:18px}.cap-item{grid-column:1/13}}
+
+/* ============ 关于 ============ */
+.about-grid{grid-column:1/13;display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.about-l{grid-column:1/6}
+.about-r{grid-column:7/13}
+.about-l h3{font-size:clamp(26px,3.4vw,40px);color:var(--paper);font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.about-l .sub{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--faint);margin-top:18px;text-transform:uppercase}
+.about-r p{font-size:14px;color:var(--text);line-height:2;margin-bottom:18px}
+.about-r p b{color:var(--paper);font-weight:600}
+.about-facts{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:30px;border-top:1px solid var(--rule)}
+.about-facts div{padding:18px 0;border-bottom:1px solid var(--rule)}
+.about-facts .k{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--faint);text-transform:uppercase}
+.about-facts .v{font-size:13.5px;color:var(--paper);margin-top:7px}
+@media(max-width:860px){.about-l,.about-r{grid-column:1/13}.about-r{margin-top:32px}}
+
+/* ============ 联系 ============ */
+.contact{padding:96px 0 64px;border-top:1px solid var(--rule)}
+.contact-in{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:start}
+.contact-l{grid-column:1/8}
+.contact-l .k{font-family:var(--mono);font-size:11px;letter-spacing:.24em;color:var(--faint);text-transform:uppercase}
+.contact-l h2{font-size:clamp(38px,6vw,72px);color:var(--paper);font-weight:700;line-height:1.1;margin:18px 0 20px;letter-spacing:-.02em}
+.contact-l p{font-size:14px;color:var(--muted);max-width:44ch}
+.contact-mail{display:inline-flex;align-items:center;gap:12px;margin-top:28px;font-family:var(--mono);font-size:15px;color:var(--paper);
+  border-bottom:1px solid var(--rule-2);padding-bottom:8px;transition:.2s}
+.contact-mail:hover{border-color:var(--paper)}
+.contact-r{grid-column:9/13;display:flex;flex-direction:column;align-items:flex-start}
+.qr-box{border:1px solid var(--rule-2);background:#fff;padding:10px;width:168px;cursor:zoom-in;transition:transform .25s}
+.qr-box:hover{transform:scale(1.02)}
+.qr-box img{width:100%;aspect-ratio:1/1;object-fit:contain}
+.qr-cap{font-size:12px;color:var(--muted);margin-top:12px}
+.intent{margin-top:30px;border-top:1px solid var(--rule);padding-top:18px;width:100%}
+.intent .k{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--faint);text-transform:uppercase}
+.intent .v{font-size:13.5px;color:var(--paper);margin-top:8px}
+.foot{max-width:var(--maxw);margin:0 auto;padding:26px 40px 36px;border-top:1px solid var(--rule);
+  display:flex;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:10.5px;color:var(--faint);letter-spacing:.08em;flex-wrap:wrap}
+@media(max-width:860px){.contact-l,.contact-r{grid-column:1/13}.contact-r{margin-top:40px}.foot{padding:24px 40px}}
+
+/* ============ 图片画廊弹窗 ============ */
+.gal-modal{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.96);display:none;flex-direction:column}
+.gal-modal.active{display:flex}
+.gal-top{display:flex;align-items:center;justify-content:space-between;padding:18px 30px;border-bottom:1px solid var(--rule)}
+.gal-top .t{font-size:15px;color:var(--paper);font-weight:600}
+.gal-top .c{font-family:var(--mono);font-size:11px;color:var(--faint);margin-left:12px}
+.gal-close{font-size:30px;color:var(--muted);cursor:pointer;line-height:1;background:none;border:0}
+.gal-close:hover{color:var(--paper)}
+.gal-stage{flex:1;display:flex;align-items:center;justify-content:center;gap:20px;padding:24px 30px;min-height:0}
+.gal-stage img{max-width:82vw;max-height:74vh;object-fit:contain;border:1px solid var(--rule)}
+.gal-nav{width:46px;height:46px;border:1px solid var(--rule-2);background:transparent;color:var(--paper);cursor:pointer;font-size:20px;flex-shrink:0;transition:.2s}
+.gal-nav:hover{background:var(--paper);color:var(--bg)}
+.gal-thumbs{display:flex;gap:8px;padding:16px 30px 22px;overflow-x:auto;border-top:1px solid var(--rule);scrollbar-width:thin}
+.gal-thumbs img{width:80px;height:54px;object-fit:cover;filter:grayscale(1);cursor:pointer;border:2px solid transparent;opacity:.5;transition:.2s;flex-shrink:0}
+.gal-thumbs img.on,.gal-thumbs img:hover{opacity:1;border-color:var(--paper)}
+@media(max-width:860px){.gal-stage{padding:14px;gap:8px}.gal-stage img{max-width:76vw;max-height:60vh}.gal-nav{width:38px;height:38px;font-size:16px}.gal-thumbs{padding:12px 14px}.gal-thumbs img{width:60px;height:42px}}
+
+/* ============ 视频弹窗 ============ */
+.v-modal{position:fixed;inset:0;z-index:210;background:rgba(0,0,0,.96);display:none;align-items:center;justify-content:center;padding:24px}
+.v-modal.active{display:flex;animation:vmIn .25s ease}
+@keyframes vmIn{from{opacity:0}to{opacity:1}}
+.v-modal-inner{width:min(94vw,1060px)}
+.v-modal-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:14px}
+.v-modal-title{font-size:clamp(16px,2.2vw,21px);color:var(--paper);font-weight:600}
+.v-modal-cat{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+.vmv{position:relative}
+.v-modal video{width:100%;max-height:78vh;display:block;background:#000;border:1px solid var(--rule-2)}
+.v-modal-close{position:absolute;top:18px;right:22px;font-size:32px;color:var(--muted);cursor:pointer;line-height:1;z-index:2;background:none;border:0}
+.v-modal-close:hover{color:var(--paper)}
+.v-modal-hint{font-family:var(--mono);font-size:10.5px;color:var(--faint);letter-spacing:.08em;margin-top:12px;text-align:center}
+@media(max-width:760px){.v-modal{padding:12px}.v-modal video{max-height:68vh}}
+
+/* ============ 二维码放大 ============ */
+.qr-modal{position:fixed;inset:0;z-index:220;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.94);
+  opacity:0;pointer-events:none;transition:opacity .25s}
+.qr-modal.active{opacity:1;pointer-events:auto}
+.qr-modal img{max-width:min(86vw,420px);max-height:86vh;background:#fff;padding:14px}
+.qr-modal .x{position:absolute;top:22px;right:26px;font-size:30px;color:var(--muted);cursor:pointer}
+
+/* ============ 滚动入场 ============ */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .work-media img{transition:none}
+}
+
+/* ============ 移动端底栏 ============ */
+.mbar{display:none}
+@media(max-width:760px){
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(10,10,10,.96);backdrop-filter:blur(12px);
+    border-top:1px solid var(--rule-2);padding:9px 14px calc(9px + env(safe-area-inset-bottom));gap:8px}
+  .mbar a{flex:1;max-width:160px;text-align:center;font-size:12px;color:var(--paper);border:1px solid var(--rule-2);padding:10px 0}
+  body{padding-bottom:62px}
+  .wrap{padding:0 20px}
+  .mh-in{padding:13px 20px}
+  .foot{padding:24px 20px}
+  .gal-top{padding:14px 18px}
+}
+
+/* ============ 打印 ============ */
 @media print{
   body{background:#fff;color:#111}
-  .masthead,.qr,.clink{border-color:#999}
-  .reveal,.js .reveal{opacity:1;transform:none}
-  .masthead{position:static;background:none;backdrop-filter:none}
-  .card{page-break-inside:avoid}
+  .masthead,.mbar,.gal-modal,.v-modal,.qr-modal,body::after{display:none!important}
+  .reveal{opacity:1!important;transform:none!important}
+  .work{border-color:#bbb;page-break-inside:avoid}
+  .work-media img{filter:none}
 }
-
-
-/* ===== 首屏入场动画（错峰淡入上浮） ===== */
-@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-@keyframes fadeDown{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
-.hero .kicker{animation:fadeDown .7s cubic-bezier(.2,.7,.2,1) both}
-.hero h1{animation:fadeUp .95s cubic-bezier(.2,.7,.2,1) .12s both}
-.hero .hero-aside{animation:fadeUp .95s cubic-bezier(.2,.7,.2,1) .30s both}
-.hero .byline{animation:fadeUp .95s cubic-bezier(.2,.7,.2,1) .48s both}
-@media (prefers-reduced-motion:reduce){
-  .hero .kicker,.hero h1,.hero .hero-aside,.hero .byline{animation:none}
-}
-
-/* ===== 求职意向行 ===== */
-.hero .intent{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:26px}
-.hero .intent .il{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--bg);background:var(--accent);padding:4px 11px;border-radius:100px;white-space:nowrap}
-.hero .intent .iv{font-family:var(--serif);font-size:clamp(15px,2vw,18px);color:var(--paper);font-weight:600}
-.hero .intent .iv b{color:var(--accent);font-weight:600}
-@media(max-width:480px){.hero .intent{gap:10px}.hero .intent .iv{font-size:15px}}
-
-/* ===== 关于 / Profile ===== */
-.about{padding:52px 0 14px;border-top:1px solid var(--rule)}
-.about .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:18px}
-.about h2{font-family:var(--serif);font-weight:700;font-size:clamp(24px,3.4vw,34px);line-height:1.25;margin:0;max-width:24ch}
-.about-lead{color:var(--muted);font-weight:300;line-height:1.85;margin-top:22px;max-width:58ch}
-
-/* ===== 背景图（案例图模糊，低对比不挡字） + 颗粒质感 ===== */
-.hero{overflow:hidden}
-.hero-bg{position:absolute;inset:-40px;z-index:0;background:url('assets/werewolf-cover.jpg') center 32%/cover;
-  filter:blur(24px) brightness(.40) saturate(.9);transform:scale(1.14);pointer-events:none}
-.hero-bg::after{content:"";position:absolute;inset:0;
-  background:linear-gradient(100deg,rgba(16,14,11,.95) 16%,rgba(16,14,11,.74) 52%,rgba(16,14,11,.88))}
-.hero>.wrap{position:relative;z-index:1}
-
-/* 章节分隔氛围带 */
-.band{position:relative;height:120px;display:flex;align-items:center;justify-content:center;overflow:hidden;
-  background:var(--bg-2);
-  border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.band .cap{position:relative;font-family:var(--mono);font-size:12px;letter-spacing:.42em;
-  text-transform:uppercase;color:var(--faint);opacity:.9}
-
-/* 全局细颗粒，提胶片 / 纸感（不挡交互） */
-body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.045;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-
-/* ===== 独立区：ComfyUI 工作流 ===== */
-.wf{padding:14px 0 78px;border-top:1px solid var(--rule)}
-.wf .wf-head{margin:46px 0 26px}
-.wf .wf-head .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:14px}
-.wf .wf-head h2{font-family:var(--serif);font-weight:700;font-size:clamp(26px,3.6vw,38px);line-height:1.2;margin:0}
-.wf .wf-head p{color:var(--muted);font-weight:300;max-width:60ch;margin:14px 0 0}
-.wf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:8px;justify-items:stretch}
-@media(max-width:900px){.wf-grid{grid-template-columns:1fr}}
-
-/* ===== PROCESS / 输入→处理→输出 视觉结构 ===== */
-.ps-col{display:flex;flex-direction:column;gap:9px}
-.ps-label{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
-.ps-val{font-size:14px;color:var(--muted);font-weight:300;line-height:1.6}
-.ps-arrow{font-size:22px;color:var(--accent);text-align:center;line-height:1}
-@media(max-width:760px){
-    .ps-arrow{transform:rotate(90deg)}
-}
-
-/* ===== CONTACT 横栏（cap 区底部，全站唯一联系入口） ===== */
-.qr-large{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;margin:28px auto 0;width:fit-content}
-.qr-large .qr-card{width:200px;height:200px;border-radius:10px;border:1px solid var(--rule-strong);background:#fff;padding:8px;box-shadow:0 18px 60px rgba(0,0,0,.35);cursor:zoom-in;transition:transform .25s ease,box-shadow .25s ease}
-.qr-large .qr-card:hover{transform:scale(1.02);box-shadow:0 24px 72px rgba(0,0,0,.45)}
-.qr-large .qr-caption{font-size:12.5px;color:var(--muted);letter-spacing:.05em}
-.qr-modal{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;background:rgba(16,14,11,.92);backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .25s ease}
-.qr-modal.active{opacity:1;pointer-events:auto}
-.qr-modal img{max-width:min(86vw,420px);max-height:86vh;border-radius:14px;border:1px solid var(--rule-strong);background:#fff;padding:12px;box-shadow:0 32px 96px rgba(0,0,0,.55)}
-.qr-modal .qr-close{position:absolute;top:22px;right:26px;font-size:28px;color:var(--muted);cursor:pointer;line-height:1}
-@media(max-width:760px){.qr-large .qr-card{width:170px;height:170px}}
-
-/* VIDEO MODAL / 视频弹窗播放（原地播放，不跳二级页） */
-.v-modal{position:fixed;inset:0;z-index:210;display:none;align-items:center;justify-content:center;
-  background:rgba(10,9,7,.94);backdrop-filter:blur(10px);padding:24px}
-.v-modal.active{display:flex;animation:vmFade .28s ease}
-@keyframes vmFade{from{opacity:0}to{opacity:1}}
-.v-modal-inner{width:min(94vw,1040px);transform:translateY(14px) scale(.98);transition:transform .32s cubic-bezier(.2,.7,.2,1)}
-.v-modal.active .v-modal-inner{transform:none}
-.v-modal-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:14px}
-.v-modal-title{font-family:var(--serif);font-size:clamp(17px,2.4vw,22px);color:var(--paper);font-weight:700;letter-spacing:.01em}
-.v-modal-cat{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--accent);white-space:nowrap}
-.v-modal .vmv{position:relative}
-.v-modal video{width:100%;max-height:78vh;display:block;background:#000;border:1px solid var(--rule-strong);border-radius:8px;box-shadow:0 30px 90px rgba(0,0,0,.6)}
-.v-modal-close{position:absolute;top:max(20px,3vh);right:max(20px,3vw);font-size:32px;color:var(--muted);cursor:pointer;line-height:1;z-index:2;transition:color .2s}
-.v-modal-close:hover{color:var(--accent)}
-.v-modal-hint{font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.08em;margin-top:12px;text-align:center}
-@media(max-width:760px){.v-modal{padding:16px}.v-modal-head{flex-direction:column;gap:4px}.v-modal video{max-height:70vh}}
-
-.contact-row{display:flex;flex-direction:column;align-items:center;gap:18px;
-  border-top:1px solid var(--rule);padding-top:28px;text-align:center}
-.contact-label{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);white-space:nowrap}
-.contact-links{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
-
-/* 封面懒加载占位骨架屏 */
-.card .thumb{background-color:#1a1714;background-image:linear-gradient(110deg,#17130f 8%,#241c14 20%,#17130f 34%);background-size:200% 100%;animation:thumbShimmer 1.5s linear infinite}
-@keyframes thumbShimmer{to{background-position:-200% 0}}
-.card .thumb.loaded{animation:none}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
-<body data-page-node-id="cOhlktJZmEGGqreroc4RrD">
+<body>
 
-<!-- 动态极光背景（仅首页） -->
-<div class="bg-aurora" aria-hidden="true" data-page-node-id="3D03NRuPUUIybioEqwLp7H"></div>
-
-<!-- MASTHEAD -->
-<header class="masthead" id="mast" data-page-node-id="5Asgw97jEE9ItFyd7BwLEA">
-  <div class="mh-in" data-page-node-id="mEGppNvmmiJOMRpfopTJDP">
-    <div data-page-node-id="o5OO0rAMWWz808MBcUjWgU"><span class="nm" data-page-node-id="QPNtNEM0JIFiSqTpmOAYAs">许多</span> <span style="color:var(--faint)" data-page-node-id="Jnp5h9fxqFdZUKkK1oBCb4">— AIGC 视觉设计师</span></div>
-      </div>
+<!-- ============ 顶栏 ============ -->
+<header class="masthead" id="mast">
+  <div class="mh-in">
+    <div class="mh-brand">许多<span>AIGC 视觉创作者</span></div>
+    <nav class="mh-nav">
+      <a href="#works">精选作品</a>
+      <a href="#workflow">AI 工作流</a>
+      <a href="#skills">专业能力</a>
+      <a href="#about">关于我</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <a class="mh-mail" href="#contact">联系我</a>
+  </div>
 </header>
 
-<!-- HERO / MANIFESTO -->
-<section class="hero" id="manifesto" data-page-node-id="vkPbqnPe4pdJ2ltq6QuXqF">
-  <div class="hero-bg" data-page-node-id="8u6RPL0GLbcYJ4AYiZB8Mk"></div>
-  <div class="wrap" data-page-node-id="7bPMMzaUPPYcLNB5461unD">
-    <div class="kicker" data-page-node-id="Sn39h2Cba7LldORBRbLuAE">AIGC Visual &amp; Narrative Creator — 2026</div>
-    <div class="hero-grid" data-page-node-id="7BYWgcoBHg10MwKB5vAY23">
-      <div data-page-node-id="hero-left">
-        <h1 data-page-node-id="nQxkPxRqQ31Ar09H2pfKoY"><span class="hl" data-page-node-id="fPgtEsPMbD0q4TuCYmqdY3">AIGC</span><br data-page-node-id="AYT2bxeGlNH6B5ijsJ9uyF">视觉设计师</h1>
-        <p class="hero-subtitle" data-page-node-id="hero-subtitle">AI视频 / 商业视觉 / 短片 / 短剧</p>
-      </div>
-      <div class="hero-aside" data-page-node-id="FcHRgb82EVhf3DaLnBDrcV">
-        <p class="lead" data-page-node-id="tgJu3HM6WgmPPBTIBWvSpU"><b data-page-node-id="CjO1qmjU1JKtZ1r0kWvF6e">从创意、编剧、分镜、视觉资产</b>，到 <b data-page-node-id="jlgLWJldR2NkP1lMtKLswZ">AI 生成、后期与最终交付</b>，覆盖完整内容生产链路。</p>
-        <div class="tags" data-page-node-id="XjvvTFlTsksfhsV3y1OK25">
-          <span data-page-node-id="bkOFjCr9Fqubatag1DKt3Y">电商TVC</span><span data-page-node-id="0ZyzTggW99mooBQtE216rs">电商套图</span><span data-page-node-id="EELluCk1zyDzilZUv9zZhd">AI 短片</span><span data-page-node-id="vxmfC5mEzNR1akeKRYc7Hz">短剧预告</span><span data-page-node-id="9FMxV13uzBrubuTPqY3OlX">叙事 / 编剧</span><span data-page-node-id="fHh7BSJ6H6rMiMgQM6JN74">旅游 IP 形象</span>
-        </div>
+<!-- ============ 首屏 ============ -->
+<section class="hero" id="top">
+  <div class="hero-frame"><img src="assets/haiyanzhi-cover.jpg" alt=""></div>
+  <div class="wrap">
+    <div class="hero-kicker">PORTFOLIO · 2026</div>
+    <h1 class="hero-title">让创意<span class="l2">成为影像。</span></h1>
+    <div class="hero-role">AIGC 视觉创作者 <span class="en">/ AI VIDEO &amp; COMMERCIAL</span></div>
+    <p class="hero-intro">从创意策划、分镜脚本、视觉资产，到 AI 生成、后期剪辑与最终交付，覆盖内容生产的完整链路。专注 AI 视频创作、商业广告制作与创意视觉设计。</p>
+    <div class="hero-tags">
+      <span>AI 视频创作</span><span>商业广告</span><span>创意视觉设计</span><span>AI 影像短片</span><span>AI 工作流搭建</span><span>视频后期</span>
+    </div>
+    <div class="hero-reel">
+      <img src="assets/coffee-tvc/coffee-cover-card.jpg" alt="咖啡机商业广告片">
+      <div class="hero-reel-ct">
+        <div class="t">咖啡机 · 商业广告片</div>
+        <div class="s">SELECTED WORK · 商业 TVC</div>
       </div>
     </div>
-    <p class="hero-philosophy" data-page-node-id="hero-philosophy">好的内容，是设计、AI 与故事的三位一体。</p>
-    <div class="byline" data-page-node-id="1lzfZbh32LHpDsp9zMRTXq">
-      <span data-page-node-id="1n24lg54FW3FlwI7ssOjEJ"><span class="av" data-page-node-id="HGEmVNVUt3TsZlTI3lr9pF"></span>许多 · AIGC 视觉设计师</span>
-      <span data-page-node-id="CsXIsR1QFH5z8aAIqzIaL8">开放合作 · 全职 / 远程 / 项目制</span>
+  </div>
+  <div class="scroll-hint">向下浏览 / SCROLL<span class="arrow"></span></div>
+</section>
+
+<!-- ============ 精选作品 ============ -->
+<section class="sec" id="works">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-idx">01</div>
+      <div class="sec-ttl"><span class="sec-kicker">Selected Works</span><h2>精选作品</h2></div>
+      <div class="sec-sub">按作品类型与完成度编排。点击作品可原位播放视频，或查看电商套图全组图片。</div>
     </div>
 
-    <!-- HERO COLLAGE / 首屏代表作品拼贴 -->
-    <div class="hero-collage" data-page-node-id="Nmf3yzSK4NZupPmGQRIxV2">
-      <a href="case-coffee-tvc.html" data-page-node-id="4o2K6ZeY8RfQkgE8YADvVG"><img src="assets/coffee-tvc/coffee-cover-card.jpg" alt="咖啡机 TVC 广告 data-page-node-id="YjrkEqhuV5h2BefpzmEyaB"><span class="tag" data-page-node-id="e4f6gHZFvFBribSr88CFG6">TVC · 商业广告</span></a>
-      <a href="case-comfy-ic-light.html" data-page-node-id="NdO1I71HBju3bb4fPYt4yD"><img src="assets/comfy-ic-light/comfy-cover-card.jpg" alt="ComfyUI 融图打光工作流 data-page-node-id="KDXGieZ0GtTYcAJrPbKFm7"><span class="tag" data-page-node-id="VsNHd5EiBzcdP8IfcpEo8z">ComfyUI · 工作流</span></a>
-      <a href="case-yunyou-xiaohe.html" data-page-node-id="jDtNaa4FyRch0eYcZEswGZ"><img src="assets/yunyou-xiaohe/yunyou-cover-card.jpg" alt="云游小河 IP 形象" data-page-node-id="EdnpWO3wnCQQ56137Q0B4r"><span class="tag" data-page-node-id="HCSxMIk6rsWRltBBH9edzU">旅游 IP 形象</span></a>
+    <div class="grid" id="worksGrid"></div>
+  </div>
+</section>
+
+<!-- ============ AI 工作流 ============ -->
+<section class="sec" id="workflow">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-idx">02</div>
+      <div class="sec-ttl"><span class="sec-kicker">AI Workflow</span><h2>AI 工作流</h2></div>
+      <div class="sec-sub">以可复用的节点流程解决视觉一致性难题，覆盖产品融图打光与多角度角色资产。</div>
+    </div>
+    <div class="grid" id="workflowGrid"></div>
+  </div>
+</section>
+
+<!-- ============ 专业能力 ============ -->
+<section class="sec" id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-idx">03</div>
+      <div class="sec-ttl"><span class="sec-kicker">Capabilities</span><h2>专业能力</h2></div>
+      <div class="sec-sub">以下能力均以实际项目为基础，聚焦 AI 视觉创作与商业内容交付。</div>
+    </div>
+    <div class="grid">
+      <div class="cap-lead reveal">
+        <div class="big">把创意、设计与 AI 生成<br>串成一条可交付的生产链路。</div>
+        <div class="note">从单一镜头到完整成片，既能把控创意方向与视觉风格，也能独立完成生成、剪辑与包装落地。</div>
+      </div>
+      <div class="cap-item reveal">
+        <div class="num">01</div><h3>创意策划</h3>
+        <ul><li>商业广告创意构思</li><li>视频内容策划</li><li>视觉创意表达</li><li>分镜脚本设计</li></ul>
+        <div class="tools">创意脚本 / 分镜 / 视觉参考</div>
+      </div>
+      <div class="cap-item reveal">
+        <div class="num">02</div><h3>AI 视频制作</h3>
+        <ul><li>AI 视频生成</li><li>人物与场景资产设计</li><li>多镜头叙事</li><li>角色与场景一致性控制</li></ul>
+        <div class="tools">Seedance 2.0 / 即梦 / Runway / MiniMax</div>
+      </div>
+      <div class="cap-item reveal">
+        <div class="num">03</div><h3>视觉设计</h3>
+        <ul><li>产品视觉设计</li><li>电商套图与广告视觉</li><li>商业 KV 表达</li><li>画面构图与灯光</li></ul>
+        <div class="tools">ComfyUI / Midjourney / ImageGen / Photoshop</div>
+      </div>
+      <div class="cap-item reveal">
+        <div class="num">04</div><h3>后期制作</h3>
+        <ul><li>视频剪辑</li><li>画面调整</li><li>字幕与音效节奏</li><li>BGM 与成片交付</li></ul>
+        <div class="tools">剪映 / FFmpeg / Python</div>
+      </div>
+      <div class="cap-item reveal">
+        <div class="num">05</div><h3>AI 工作流</h3>
+        <ul><li>AI 工具应用</li><li>节点工作流搭建</li><li>视觉一致性控制</li><li>多角度资产制作</li></ul>
+        <div class="tools">ComfyUI / WorkBuddy / Coze / AutoGen</div>
+      </div>
+      <div class="cap-item reveal">
+        <div class="num">06</div><h3>叙事与配音</h3>
+        <ul><li>短剧改编</li><li>视觉叙事与节奏</li><li>AI 情感配音</li><li>歌词可视化</li></ul>
+        <div class="tools">AI 配音 / 歌词排版 / 网文创作</div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- 作品分类筛选：胶囊分类条（无「全部」，默认进入第一个分类） -->
-<div class="filterwrap" id="filterbar" data-page-node-id="0aeVMWEaUdIMnrlTPPUlzr">
-  <div class="filterpill-box" data-page-node-id="6Tj6gnbmucSN8NpOkhnjyE">
-    <button class="fpill active" data-filter="ecom" data-page-node-id="rJcQTG8HkV3qC7XcH5A8XZ">电商套图</button>
-    <button class="fpill" data-filter="commercial">电商TVC</button>
-    <button class="fpill" data-filter="aishop">信息流与数字人</button>
-    <button class="fpill" data-filter="film" data-page-node-id="B8mCHW7aLcyw9vHNmGLSfe">短片短剧</button>
-    <button class="fpill" data-filter="ip" data-page-node-id="Wt5XKcLuuTaBfidb1ZCQzA">原创IP+音乐</button>
-    <button class="fpill" data-filter="workflow">ComfyUI 工作流</button>
+<!-- ============ 关于我 ============ -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-idx">04</div>
+      <div class="sec-ttl"><span class="sec-kicker">About</span><h2>关于我</h2></div>
+      <div class="sec-sub">职业方向、创作领域与项目经验概览。</div>
+    </div>
+    <div class="grid">
+      <div class="about-grid reveal">
+        <div class="about-l">
+          <h3>许多<br>AIGC 视觉创作者</h3>
+          <div class="sub">AI VIDEO &amp; COMMERCIAL VISUAL</div>
+        </div>
+        <div class="about-r">
+          <p>我的创作集中在 <b>AI 视频创作、商业广告制作与创意视觉设计</b>。从产品 TVC、电商信息流、AI 数字人，到动画短片、短剧预告与原创 IP，参与过完整的创意视觉生产链路。</p>
+          <p>我把 AI 当作创作工具而非目的——<b>让作品成为主角，让技术服务于表达</b>。在项目中承担创意构思、分镜规划、视觉资产制作、AI 生成、后期剪辑与最终交付等环节。</p>
+          <p>持续搭建可复用的 AI 工作流，解决角色一致性、融图打光与多角度资产等实际问题，让创意能更稳定地落地为成片。</p>
+          <div class="about-facts">
+            <div><div class="k">创作领域</div><div class="v">AI 视频 · 商业广告 · 创意视觉</div></div>
+            <div><div class="k">求职方向</div><div class="v">AI 视频创作 / AIGC 视觉设计</div></div>
+            <div><div class="k">项目类型</div><div class="v">TVC · 信息流 · 数字人 · 短片 · IP</div></div>
+            <div><div class="k">工作方式</div><div class="v">创意到交付的完整链路</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
-  <div class="fnote" id="fnote"></div>
+</section>
+
+<!-- ============ 联系 ============ -->
+<section class="contact" id="contact">
+  <div class="wrap contact-in reveal">
+    <div class="contact-l">
+      <div class="k">Contact</div>
+      <h2>期待与你<br>聊聊合作。</h2>
+      <p>如果你正在寻找能独立完成 AI 视觉与商业内容创作的伙伴，欢迎联系。</p>
+      <a class="contact-mail" href="mailto:x2288@foxmail.com">x2288@foxmail.com <span>↗</span></a>
+    </div>
+    <div class="contact-r">
+      <div class="qr-box" data-action="qr-zoom" role="button" tabindex="0" aria-label="放大微信二维码"><img src="assets/wechat-qr.png" alt="微信二维码"></div>
+      <div class="qr-cap">点击放大 · 扫码添加微信</div>
+      <div class="intent"><div class="k">求职意向</div><div class="v">AI 视频创作 / AIGC 视觉设计师</div></div>
+    </div>
+  </div>
+  <div class="foot"><span>© 2026 许多 · AIGC 视觉创作者</span><span>让创意，成为影像。</span></div>
+</section>
+
+<!-- ============ 移动端底栏 ============ -->
+<div class="mbar">
+  <a href="#works">作品</a>
+  <a href="#workflow">工作流</a>
+  <a href="mailto:x2288@foxmail.com">邮箱</a>
+  <a href="#" id="mbwx">微信</a>
 </div>
-
-<!-- WORK / ALL CASES -->
-<section class="gallery" id="works" data-page-node-id="d1AlwN3gtkQi0ByFatZELb">
-  <div class="wrap" data-page-node-id="BSjkMne6rs0noxcXDN3xBY">
-    <div class="section-head" data-page-node-id="works-head">
-      <span class="eyebrow" data-page-node-id="works-eyebrow">Work</span>
-    </div>
-    <div class="works-grid" data-page-node-id="AHkZoU1T7Nunjqct0HjnoD">
-
-      <a class="card reveal" id="case1" data-cat="ecom" href="case-sanag-x6s.html" style="text-decoration:none;color:inherit;display:block" data-page-node-id="7DDnl3SXocUhY80uXWu7bv">
-        <div class="thumb" data-bg="assets/sanag-x6s/sanag-cover-card.jpg" style="background-color:#1a1714" data-page-node-id="sq54CuR43RdhHEg26Hq4Dr">
-          <span class="ctag" data-page-node-id="KlN4oEdVOpz2GOfuuKXIvB">电商套图</span>
-          <span class="fplay" data-page-node-id="OldSB1EqB3V0iATBZ0UpI9">▶ 查看详情页</span>
-        </div>
-        <div class="cmeta" data-page-node-id="kyieoeFitv9X1206vDNsM6">
-          <h3 class="ctitle" data-page-node-id="11tEJXcfGYfFFRXDIlER5R">蓝牙音响</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case2" data-cat="ecom" href="case-lumene.html" style="text-decoration:none;color:inherit;display:block" data-page-node-id="EfksOOXvqlVliv5ub7pjGn">
-        <div class="thumb" data-bg="assets/lumene/lumene-cover-card.jpg" style="background-color:#1a1714" data-page-node-id="JINPVaCu3FbR1nIRlVcv6N">
-          <span class="ctag" data-page-node-id="xyDvtOOiFCG6o8aq8urnYI">电商套图</span>
-          <span class="fplay" data-page-node-id="937inv9Y5BqDrnSqjXM0kQ">▶ 查看详情页</span>
-        </div>
-        <div class="cmeta" data-page-node-id="SWUTLzrFho5rrtOWotiBEZ">
-          <h3 class="ctitle" data-page-node-id="9eQswUELO9FsLJIEnqotED">北欧补水面霜</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case3" data-cat="ecom" href="case-carslan.html" style="text-decoration:none;color:inherit;display:block" data-page-node-id="lhIC590qLdvlD9rXSKB5DA">
-        <div class="thumb" data-bg="assets/carslan/carslan-cover-card.jpg" style="background-color:#1a1714" data-page-node-id="InGZY0h7mqtMtpPQQTWnec">
-          <span class="ctag" data-page-node-id="JJh6eBGZ0t2Tui4ddNV3N4">电商套图</span>
-          <span class="fplay" data-page-node-id="mjvaxw8sMmS1J1ZQqoCw89">▶ 查看详情页</span>
-        </div>
-        <div class="cmeta" data-page-node-id="M3N5xwFY4zp9ntdPhsvjqO">
-          <h3 class="ctitle" data-page-node-id="D4RvTb1dTdQ6oQoVneoBxK">卡姿兰口红</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case4" data-cat="ecom" href="case-mijia-luggage.html" style="text-decoration:none;color:inherit;display:block" data-page-node-id="0AGSnByddh0xTLyXMWQCv7">
-        <div class="thumb" data-bg="assets/mijia-luggage/mijia-cover-card.jpg" style="background-color:#1a1714" data-page-node-id="rhgZBjpjwMXmBFChKUBYis">
-          <span class="ctag" data-page-node-id="IFyB1bUIoWr3dbp0S4E6be">电商套图</span>
-          <span class="fplay" data-page-node-id="caMa7sKKKcGpYH6ypQAdVs">▶ 查看详情页</span>
-        </div>
-        <div class="cmeta" data-page-node-id="fil5LTDgDACHB6t1HfVwVd">
-          <h3 class="ctitle" data-page-node-id="7urLLIRdhoaFPJHXFKDwga">米家行李箱</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case5" data-cat="film" href="case-werewolf.html" style="text-decoration:none;color:inherit;display:block" data-page-node-id="7mW6efIeGAN5QfJiGHGFwZ">
-        <div class="thumb" data-bg="assets/werewolf-cover.jpg" style="background-color:#0a0810" data-page-node-id="szPuV5Wud2mDHp0Xg6RkeN">
-          <span class="ctag" data-page-node-id="F3zyKdWQFaI4EcMT3uVlPp">短片 · 短剧</span>
-          <span class="fplay" data-page-node-id="pZ3GoukDEXOhIyGy9Dk1xI">▶ 播放预告片 (2:10)</span>
-        </div>
-        <div class="cmeta" data-page-node-id="UnGOH1l35N5w6BSQecAF2J">
-          <h3 class="ctitle" data-page-node-id="js05YWBSc6I0A1smeVIv06">《Rejected by the Alpha King》预告片</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case6" data-cat="ip" href="case-yunyou-xiaohe.html" style="text-decoration:none;color:inherit;display:block" data-page-node-id="TFIbUNMvsNETDlK3l9IVjg">
-        <div class="thumb" data-bg="assets/yunyou-xiaohe/yunyou-cover-card.jpg" style="background-color:#1a1714" data-page-node-id="79jqSEbirfNMvl4OkaE2tu">
-          <span class="ctag" data-page-node-id="J7Yt4B9oC8KGRDFhJwmMDs">旅游 IP 形象</span>
-          <span class="fplay" data-page-node-id="CAgAl1vyGzWzX8tU8icESc">▶ 查看详情页</span>
-        </div>
-        <div class="cmeta" data-page-node-id="aD5hiUDlY3EGt07GBKje6D">
-          <h3 class="ctitle" data-page-node-id="EwEFd46vBMvMilgAMKmuQ4">云游小河旅游小精灵</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case7" data-cat="commercial" href="case-haiyanzhi.html" style="text-decoration:none;color:inherit;display:block" data-page-node-id="Dt7xNSGOIKgugPaAD2fYwl">
-        <div class="thumb" data-bg="assets/haiyanzhi-cover.jpg" style="background-color:#0a0810" data-page-node-id="e5W7GBkYINF7dggflPu9b6">
-          <span class="ctag" data-page-node-id="A8Kn4RGt9yTqBPFcPIPMIH">电商TVC</span>
-          <span class="fplay" data-page-node-id="i49IdQquSVeANEPI3GgCEd">▶ 播放 TVC (0:20)</span>
-        </div>
-        <div class="cmeta" data-page-node-id="9hZcFfKF7AZok5k0wRX6RJ">
-          <h3 class="ctitle" data-page-node-id="F2OhOC2xFQYBHbq8tcipgp">海之言 · TVC 广告片</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case8" data-cat="ecom" href="case-supor-knife.html" style="text-decoration:none;color:inherit;display:block" data-page-node-id="Z9REX9SeXLvymzz9ieUEV5">
-        <div class="thumb" data-bg="assets/supor-knife/supor-cover-card.jpg" style="background-color:#1a1714" data-page-node-id="h3PaDNZmKD7l94Ll8F4H9V">
-          <span class="ctag" data-page-node-id="SwE8pOOMOU1AmJBljnsFO3">电商套图</span>
-          <span class="fplay" data-page-node-id="xrzecS4fJJp6hI99141OX1">▶ 查看详情页</span>
-        </div>
-        <div class="cmeta" data-page-node-id="8skWHH4PNSZnhuyoZadK5i">
-          <h3 class="ctitle" data-page-node-id="Epa3lIfVuIEhechtRRi9I3">苏泊尔切刀</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case9" data-cat="ecom" href="case-jingyu-chair.html" style="text-decoration:none;color:inherit;display:block" data-page-node-id="4A5Sfm4bZdHw1D6L0aDdy2">
-        <div class="thumb" data-bg="assets/jingyu-chair/jingyu-cover-card.jpg" style="background-color:#1a1714" data-page-node-id="NjtmMkZO4lVZRaIyXbcfGj">
-          <span class="ctag" data-page-node-id="ANHqTESooXQcnEOhiwo4Fj">电商套图</span>
-          <span class="fplay" data-page-node-id="hZD0vGNOwgnlfqAfFZbRRI">▶ 查看详情页</span>
-        </div>
-        <div class="cmeta" data-page-node-id="5Dn3DqlSY0xH1YcUWmW2X8">
-          <h3 class="ctitle" data-page-node-id="xGSZoMHQB78eJMImuZjN9J">人体工学椅</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case11" data-cat="commercial" href="case-coffee-tvc.html" style="text-decoration:none;color:inherit;display:block" data-page-node-id="z9HYmaMC4kRE7tJOAzwyhZ">
-        <div class="thumb" data-bg="assets/coffee-tvc/coffee-cover-card.jpg" style="background-color:#1a1714" data-page-node-id="zhMaIXNPrkcuWMrwv0V8C5">
-          <span class="ctag" data-page-node-id="UhBcUhVrzoBT8quDLAxzfS">电商TVC</span>
-          <span class="fplay" data-page-node-id="Zfy52cBWUyyRKy8ADw3PQi">▶ 查看 TVC</span>
-        </div>
-        <div class="cmeta" data-page-node-id="NDRckAHiMs2giswYjdlBDJ">
-          <h3 class="ctitle" data-page-node-id="ILYq5E4GWEsnApMv9sLPzR">咖啡机·TVC广告片</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case12" data-cat="commercial" href="case-mojing-tvc.html" style="text-decoration:none;color:inherit;display:block">
-        <div class="thumb" data-bg="assets/mojing-tvc/cover-card.jpg" style="background-color:#1a1714">
-          <span class="ctag">电商TVC</span>
-          <span class="fplay">▶ 查看 TVC</span>
-        </div>
-        <div class="cmeta">
-          <h3 class="ctitle">墨镜·TVC广告片</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case15" data-cat="commercial" href="case-candle-tvc.html" style="text-decoration:none;color:inherit;display:block">
-        <div class="thumb" data-bg="assets/candle-tvc/cover-card.jpg" style="background-color:#1a1714">
-          <span class="ctag">电商TVC</span>
-          <span class="fplay">▶ 查看 TVC</span>
-        </div>
-        <div class="cmeta">
-          <h3 class="ctitle">香薰蜡烛·TVC广告片</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case13" data-cat="film" href="case-qingxian-tianbiao.html" style="text-decoration:none;color:inherit;display:block" data-page-node-id="cG8TtM7HS2qWfnF6zL9pXa">
-        <div class="thumb" data-bg="assets/qingxian-tianbiao/cover-card.jpg" style="background-color:#1a1714" data-page-node-id="aB3mKxP9vQnJdL5wR8sYhT">
-          <span class="ctag" data-page-node-id="xC4nL6wR9sTzJkP8vQmD2g">短片 · 短剧</span>
-          <span class="fplay" data-page-node-id="bV5oM7xS0uQwKkN9wRnE3h">▶ 观看短片</span>
-        </div>
-        <div class="cmeta" data-page-node-id="dP6qN8yT1vRxLlO0xSoF4i">
-          <h3 class="ctitle" data-page-node-id="eR7rO9zU2wSyMmP1yTpG5j">《请先填表》动画短片</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case14" data-cat="film" href="case-shumao-tegong.html" style="text-decoration:none;color:inherit;display:block">
-        <div class="thumb" data-bg="assets/shumao-tegong/cover-card.jpg" style="background-color:#1a1714">
-          <span class="ctag">动画短片 · 叙事</span>
-          <span class="fplay">▶ 观看短片</span>
-        </div>
-        <div class="cmeta">
-          <h3 class="ctitle">《鼠猫特工》动画短片</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case24" data-cat="aishop" href="case-feed-lintroller.html" style="text-decoration:none;color:inherit;display:block">
-        <div class="thumb" data-bg="assets/feed-lintroller/cover-card.jpg" style="background-color:#1a1714">
-          <span class="ctag">信息流</span>
-          <span class="fplay">▶ 观看成片</span>
-        </div>
-        <div class="cmeta">
-          <h3 class="ctitle">粘毛滚轮 · 信息流视频</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case25" data-cat="aishop" href="case-feed-hairdryer.html" style="text-decoration:none;color:inherit;display:block">
-        <div class="thumb" data-bg="assets/feed-hairdryer/cover-card.jpg" style="background-color:#1a1714">
-          <span class="ctag">信息流 · 数字人</span>
-          <span class="fplay">▶ 观看成片</span>
-        </div>
-        <div class="cmeta">
-          <h3 class="ctitle">吹风机《吹发的秘密》· AI信息流</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case26" data-cat="aishop" href="case-feed-razor.html" style="text-decoration:none;color:inherit;display:block">
-        <div class="thumb" data-bg="assets/feed-razor/cover-card.jpg" style="background-color:#1a1714">
-          <span class="ctag">信息流</span>
-          <span class="fplay">▶ 观看成片</span>
-        </div>
-        <div class="cmeta">
-          <h3 class="ctitle">剃须刀 · 信息流视频</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case22" data-cat="aishop" href="case-feed-candle.html" style="text-decoration:none;color:inherit;display:block">
-        <div class="thumb" data-bg="assets/feed-candle/cover-card.jpg" style="background-color:#1a1714">
-          <span class="ctag">信息流</span>
-          <span class="fplay">▶ 观看成片</span>
-        </div>
-        <div class="cmeta">
-          <h3 class="ctitle">香薰蜡烛 · 信息流视频</h3>
-        </div>
-      </a>
-      <a class="card reveal" id="case16" data-cat="aishop" href="case-digital-human.html" style="text-decoration:none;color:inherit;display:block">
-        <div class="thumb" data-bg="assets/digital-human/cover-card.jpg" style="background-color:#1a1714">
-          <span class="ctag">数字人</span>
-          <span class="fplay">▶ 播放短片 (0:15)</span>
-        </div>
-        <div class="cmeta">
-          <h3 class="ctitle">桌面小风扇 · AI 数字人种草短片</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case17" data-cat="aishop" href="case-shampoo-tvc.html" style="text-decoration:none;color:inherit;display:block">
-        <div class="thumb" data-bg="assets/shampoo-tvc/cover-card.jpg" style="background-color:#1a1714">
-          <span class="ctag">数字人</span>
-          <span class="fplay">▶ 播放广告 (0:30)</span>
-        </div>
-        <div class="cmeta">
-          <h3 class="ctitle">洗发水 · 海外AI数字人</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case10" data-cat="workflow" href="case-comfy-ic-light.html" style="text-decoration:none;color:inherit;display:block" data-page-node-id="IurZ6fMvrM08ENHcqnEBCY">
-        <div class="thumb" data-bg="assets/comfy-ic-light/comfy-cover-card.jpg" style="background-color:#1a1714" data-page-node-id="saA10TFXB7qcdxhhEON1BU">
-          <span class="ctag" data-page-node-id="v7qQX7CQOBrF4takqDZPoc">WORKFLOW</span>
-          <span class="fplay" data-page-node-id="OMIMiTmPdrTGOfdqvZ0eBv">▶ 查看工作流</span>
-        </div>
-        <div class="cmeta" data-page-node-id="D8hR2sJJxqeLo4AGuipqyH">
-          <h3 class="ctitle" data-page-node-id="Ki4DfUfP9WUulKvlzhkE5O">融图打光工作流</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case18" data-cat="workflow" href="case-multiview-workflow.html" style="text-decoration:none;color:inherit;display:block" data-page-node-id="aNr582EUEO3mJDTuz4QqYL">
-        <div class="thumb" data-bg="assets/multiview-workflow/multiview-cover-card.jpg" style="background-color:#1a1714" data-page-node-id="3l1E4tKcCnur6PmT5AuDHm">
-          <span class="ctag" data-page-node-id="Z70APijVXG7kWFRuk0d2Wi">WORKFLOW</span>
-          <span class="fplay" data-page-node-id="nDwl2Kh5TheNEx77Rf8UB2">▶ 查看工作流</span>
-        </div>
-        <div class="cmeta" data-page-node-id="B31zuev1mnN1DGeMn4yJ0V">
-          <h3 class="ctitle" data-page-node-id="vEROs3ulRToxnMzEmu4nsB">多角度角色工作流</h3>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case19" data-cat="ip" href="https://x2288-boop.github.io/portfolio/lyric-player/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block">
-        <div class="thumb" data-bg="assets/ai-music/cover-card.jpg" style="background-color:#1a1714">
-          <span class="ctag">AI 音乐 · 外链</span>
-          <span class="fplay">↗ 打开播放器</span>
-          <div class="lyr"><div class="lt">《时光来信》</div><div class="lb">
-<div class="lrow" data-time="13780">推开窗看见旧时光</div>
-<div class="lrow" data-time="16620">风轻轻掠过老围墙</div>
-<div class="lrow" data-time="20940">那些没说完的向往</div>
-<div class="lrow" data-time="23400">静静躺在回忆行囊</div>
-<div class="lrow" data-time="26880">原来时光不会匆忙</div>
-<div class="lrow" data-time="30300">只是我们走得慌张</div>
-<div class="lrow" data-time="33480">某段被遗忘的晴朗</div>
-<div class="lrow" data-time="36840">还在心底慢慢发亮</div>
-<div class="lrow" data-time="40220">如果拥有一台时光机</div>
-<div class="lrow" data-time="43560">回到那年黄昏的河堤</div>
-<div class="lrow" data-time="47480">不用追赶前路的谜题</div>
-<div class="lrow" data-time="50540">只留住此刻温柔呼吸</div>
-<div class="lrow" data-time="54280">如果拥有一台时光机</div>
-<div class="lrow" data-time="57120">接住所有散落的叹息</div>
-<div class="lrow" data-time="60680">岁月慢慢写下的日记</div>
-<div class="lrow" data-time="64080">藏着不曾褪色的情绪</div>
-<div class="lrow" data-time="71980">路灯拉长孤单身影</div>
-<div class="lrow" data-time="73940">耳机循环熟悉旋律</div>
-<div class="lrow" data-time="75580">那些遗憾不必叹息</div>
-<div class="lrow" data-time="77280">都是成长留下印记</div>
-<div class="lrow" data-time="79000">原来时光不会匆忙</div>
-<div class="lrow" data-time="80660">只是我们走得慌张</div>
-<div class="lrow" data-time="82340">某段被遗忘的晴朗</div>
-<div class="lrow" data-time="84060">还在心底慢慢发亮</div>
-<div class="lrow" data-time="86140">如果拥有一台时光机</div>
-<div class="lrow" data-time="89480">回到那年黄昏的河堤</div>
-<div class="lrow" data-time="93340">不用追赶前路的谜题</div>
-<div class="lrow" data-time="96040">只留住此刻温柔呼吸</div>
-<div class="lrow" data-time="98860">如果拥有一台时光机</div>
-<div class="lrow" data-time="101120">接住所有散落的叹息</div>
-<div class="lrow" data-time="105100">岁月慢慢写下的日记</div>
-<div class="lrow" data-time="108480">藏着不曾褪色的情绪</div>
-<div class="lrow" data-time="125500">不必追赶远方的黎明</div>
-<div class="lrow" data-time="129000">当下风景也值得珍惜</div>
-<div class="lrow" data-time="132560">所有相遇所有别离</div>
-<div class="lrow" data-time="135560">都是时光赠予的信</div>
-<div class="lrow" data-time="140180">如果拥有一台时光机</div>
-<div class="lrow" data-time="143460">回到那年黄昏的河堤</div>
-<div class="lrow" data-time="147480">不用追赶前路的谜题</div>
-<div class="lrow" data-time="150660">只留住此刻温柔呼吸</div>
-<div class="lrow" data-time="154240">如果拥有一台时光机</div>
-<div class="lrow" data-time="157040">接住所有散落的叹息</div>
-<div class="lrow" data-time="160540">岁月慢慢写下的日记</div>
-<div class="lrow" data-time="164340">藏着不曾褪色的情绪</div>
-<div class="lrow" data-time="169360">风轻轻 慢慢停</div>
-<div class="lrow" data-time="173300">时光安静</div>
-            </div></div>
-        </div>
-        <div class="cmeta">
-          <h3 class="ctitle">《时光来信》</h3>
-          <button class="mplay" type="button" data-src="lyric-player/song.mp3">▶ 播放歌曲</button>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case20" data-cat="ip" href="https://x2288-boop.github.io/portfolio/lyric-player-4/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block">
-        <div class="thumb" data-bg="assets/ai-music/cover-jiubianqian.jpg" style="background-color:#1a1714">
-          <span class="ctag">AI 音乐 · 外链</span>
-          <span class="fplay">↗ 打开播放器</span>
-          <div class="lyr"><div class="lt">《旧便签》</div><div class="lb">
-<div class="lrow" data-time="10420">粉笔灰落在靠窗的桌面</div>
-<div class="lrow" data-time="13020">第一次见你 是喧闹的课间</div>
-<div class="lrow" data-time="15620">我们总为一点小事争辩</div>
-<div class="lrow" data-time="18120">转过身却又笑着和好如初</div>
-<div class="lrow" data-time="21060">书页翻过 一年又一年</div>
-<div class="lrow" data-time="23840">你的名字藏在我的字里面</div>
-<div class="lrow" data-time="26380">那些想说的话到了嘴边</div>
-<div class="lrow" data-time="29060">最后只剩一句</div>
-<div class="lrow" data-time="29900">明天见</div>
-<div class="lrow" data-time="31500">课桌中线隔着两个世界</div>
-<div class="lrow" data-time="34540">却隔不开望向你的视线</div>
-<div class="lrow" data-time="37340">那些没说出口的想念</div>
-<div class="lrow" data-time="39860">被晚风带过屋檐</div>
-<div class="lrow" data-time="42100">你还记不记得 那张旧便签</div>
-<div class="lrow" data-time="45200">写着我喜欢你 却没让你看见</div>
-<div class="lrow" data-time="47860">三年的风 三年的雨</div>
-<div class="lrow" data-time="50060">吹不散我们走过的每一天</div>
-<div class="lrow" data-time="52720">你还记不记得 那个少年</div>
-<div class="lrow" data-time="55860">把所有心事藏在课桌里面</div>
-<div class="lrow" data-time="58360">如果时光能够再重来一遍</div>
-<div class="lrow" data-time="61160">我一定会说 我喜欢你</div>
-<div class="lrow" data-time="66320">电影院外落着细雨点点</div>
-<div class="lrow" data-time="69120">旧校园还留着你的侧脸</div>
-<div class="lrow" data-time="71460">错题本写满我们的心愿</div>
-<div class="lrow" data-time="74420">一句别怕 就陪我走过那几年</div>
-<div class="lrow" data-time="76840">分班以后隔着遥远的座位</div>
-<div class="lrow" data-time="79760">清晨扫地也成了短暂相随</div>
-<div class="lrow" data-time="82440">毕业那天你递来的手表</div>
-<div class="lrow" data-time="85060">让整个夏天停在那一回</div>
-<div class="lrow" data-time="87320">课桌中线隔着两个世界</div>
-<div class="lrow" data-time="90520">你的名字却从没走远</div>
-<div class="lrow" data-time="93200">那些没说出口的想念</div>
-<div class="lrow" data-time="95840">一直藏在青春里面</div>
-<div class="lrow" data-time="97940">你还记不记得 那张旧便签</div>
-<div class="lrow" data-time="101220">写着我喜欢你 却没让你看见</div>
-<div class="lrow" data-time="103860">三年的风 三年的雨</div>
-<div class="lrow" data-time="106100">吹不散我们走过的每一天</div>
-<div class="lrow" data-time="108720">你还记不记得 那个少年</div>
-<div class="lrow" data-time="111820">把所有心事藏在课桌里面</div>
-<div class="lrow" data-time="114360">如果时光能够再重来一遍</div>
-<div class="lrow" data-time="117180">我一定会说 我喜欢你</div>
-<div class="lrow" data-time="122400">我曾害怕毕业就是终点</div>
-<div class="lrow" data-time="125400">害怕我们走散在人海里面</div>
-<div class="lrow" data-time="128180">后来才发现 有些人啊</div>
-<div class="lrow" data-time="130540">走了很远 还是会再遇见</div>
-<div class="lrow" data-time="132920">江边夜色慢慢亮起来</div>
-<div class="lrow" data-time="136040">我又拿出那张旧便签</div>
-<div class="lrow" data-time="138160">你笑着问我 这么多年以后</div>
-<div class="lrow" data-time="140980">这一次 还要不要说再见</div>
-<div class="lrow" data-time="143180">你还记不记得 那张旧便签</div>
-<div class="lrow" data-time="146160">写着我喜欢你 却没让你看见</div>
-<div class="lrow" data-time="149180">三年的风 三年的雨</div>
-<div class="lrow" data-time="151380">终于把我们带回彼此身边</div>
-<div class="lrow" data-time="154160">你还记不记得 那个少年</div>
-<div class="lrow" data-time="157180">一直把你放在心里面</div>
-<div class="lrow" data-time="159680">如果时光真的能够再重来一遍</div>
-<div class="lrow" data-time="162480">我还是会说 我喜欢你</div>
-<div class="lrow" data-time="167780">我还是会说</div>
-<div class="lrow" data-time="169780">我喜欢你</div>
-<div class="lrow" data-time="171680">那张旧便签</div>
-<div class="lrow" data-time="173860">留了好多年</div>
-<div class="lrow" data-time="175340">这一次</div>
-<div class="lrow" data-time="176460">我们不说再见</div>
-            </div></div>
-        </div>
-        <div class="cmeta">
-          <h3 class="ctitle">《旧便签》</h3>
-          <button class="mplay" type="button" data-src="lyric-player-4/song.mp3">▶ 播放歌曲</button>
-        </div>
-      </a>
-
-      <a class="card reveal" id="case21" data-cat="aishop" href="case-feed-ecom.html" style="text-decoration:none;color:inherit;display:block">
-        <div class="thumb" data-bg="assets/feed-ecom/cover-card.jpg" style="background-color:#1a1714">
-          <span class="ctag">信息流</span>
-          <span class="fplay">▶ 观看成片</span>
-        </div>
-        <div class="cmeta">
-          <h3 class="ctitle">桌面制冷小风扇 · 信息流视频</h3>
-        </div>
-      </a>
-
-
-      <a class="card reveal" id="case23" data-cat="aishop" href="case-feed-cream.html" style="text-decoration:none;color:inherit;display:block">
-        <div class="thumb" data-bg="assets/feed-cream/cover-card.jpg" style="background-color:#1a1714">
-          <span class="ctag">信息流</span>
-          <span class="fplay">▶ 观看成片</span>
-        </div>
-        <div class="cmeta">
-          <h3 class="ctitle">LUMENE 面霜 · 信息流视频</h3>
-        </div>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- CAPABILITIES / ABOUT / CONTACT -->
-<section class="cap" id="about" data-page-node-id="mj8xryMS8afeeSP2FAaIsh">
-  <div class="wrap cap-wrap" data-page-node-id="QDXjzTFx19W2FpiC9fkVfE">
-    <div class="cap-personal" data-page-node-id="N6rKsYq6QB8sUj3cTLJ4Dv">
-      <div class="cap-label" data-page-node-id="KxE7VVf2vCc7xxH3X74b8l">Personal / About</div>
-      <div class="cap-name" data-page-node-id="s5BNj3lsK4C4emkeKU8XF3">许多</div>
-      <div class="cap-role" data-page-node-id="PS2lD6h80zqQqC79hCy9oQ">AIGC 视觉设计师</div>
-      <ul class="cap-fields" data-page-node-id="1At1Y61qsCt9Yi88CKHZrk">
-        <li data-page-node-id="FwRkiiRRARga2N3xILVcl9">AI 视频 / 商业视觉 / 内容创作</li>
-      </ul>
-      <div class="cap-pipeline-label" data-page-node-id="jLXmHVJOJ6XfQtxkv9v0XC">求职方向</div>
-      <div class="cap-pipeline" data-page-node-id="DDV00IGyLrPkVPPGzOVGxo">AI 视频生成 / AIGC 视觉<br data-page-node-id="nmT4vfYNlCVeWngKE2TPN9">商业内容 / 影视短片</div>
-      <div class="cap-pipeline-label" data-page-node-id="jLXmHVJOJ6XfQtxkv9v0Xc2">能力概述</div>
-      <div class="cap-pipeline" data-page-node-id="DDV00IGyLrPkVPPGzOVGxc2">从创意、编剧、分镜、视觉资产，到 AI 生成、后期与最终交付，覆盖完整内容生产链路。</div>
-    </div>
-    <div class="cap-list" data-page-node-id="lCPHbVsABNZDK6M8AonAim">
-      <div class="cap-label" data-page-node-id="XiILhBEcmiz2JHoJ1JeaBd">Capabilities / 能力体系</div>
-      <div class="cap-item" data-page-node-id="IDY3hCAjmi81fMTSNI0CFR">
-        <div class="cap-num" data-page-node-id="iQiHQdHnTDBFtBNk0nFlqc">01</div>
-        <div data-page-node-id="J9ZE5H0fv1wgJYeCBsWLZb">
-          <div class="cap-item-title" data-page-node-id="btaB8oFCHlXi2wHGnEmrho">AI 视频</div>
-          <div class="cap-item-desc" data-page-node-id="qyOF4veSKPZbMxib4xmORP">商业 TVC · AI 短片 · 多镜头叙事 · 角色与场景一致性</div>
-          <div class="cap-tools" data-page-node-id="ai-video-tools">Seedance 2.0 / 即梦AI / Runway / MiniMax</div>
-        </div>
-      </div>
-      <div class="cap-item" data-page-node-id="kxSZiI9hCauu3bOhWaVZik">
-        <div class="cap-num" data-page-node-id="IAhj2PnzmByrfxNCFGTTl4">02</div>
-        <div data-page-node-id="M261OJNBTDfbcfCmJi9lOg">
-          <div class="cap-item-title" data-page-node-id="ZTfFb8jGAD2VRmtvFC6Tga">商业视觉</div>
-          <div class="cap-item-desc" data-page-node-id="8moRuyy7sFVLHs34EfINLu">品牌 TVC · 电商套图 · 产品场景 · KV 与广告视觉</div>
-          <div class="cap-tools" data-page-node-id="visual-tools">ComfyUI / Midjourney / ImageGen / Photoshop</div>
-        </div>
-      </div>
-      <div class="cap-item" data-page-node-id="b5psaFhrZpAQEY5j4alUvM">
-        <div class="cap-num" data-page-node-id="WgleROJtiyRkikqDa4WFgT">03</div>
-        <div data-page-node-id="Ud2jLqbTJtOoDalWrAVwB3">
-          <div class="cap-item-title" data-page-node-id="V6c7tmjDEJLAlPduy5YdVA">编剧 / 叙事</div>
-          <div class="cap-item-desc" data-page-node-id="XEtZcqLSGnNK8ecClHZY5h">创意策划 · 分镜脚本 · 短剧改编 · 视觉叙事 · 节奏设计</div>
-          <div class="cap-tools" data-page-node-id="story-tools">分镜 / 网文创作 / 短剧改编 / AI 配音</div>
-        </div>
-      </div>
-      <div class="cap-item" data-page-node-id="ms34APFXRfl6sNVoRCvX3Q">
-        <div class="cap-num" data-page-node-id="eBfRdUi3Md3K7g11rSSlDl">04</div>
-        <div data-page-node-id="EMgD35ZCH30vXVKfhvQy9a">
-          <div class="cap-item-title" data-page-node-id="7cbXCRIyb4d658FAy8seUK">工作流</div>
-          <div class="cap-item-desc" data-page-node-id="c0rH5StpMiRjKo9E94mMyQ">AI 资产生成 · 节点工作流 · 提示词工程 · 生产流程标准化</div>
-          <div class="cap-tools" data-page-node-id="workflow-tools">WorkBuddy / Coze / AutoGen / ComfyUI</div>
-        </div>
-      </div>
-      <div class="cap-item" data-page-node-id="ms34APFXRfl6sNVoRCvX3d">
-        <div class="cap-num" data-page-node-id="eBfRdUi3Md3K7g11rSSlDm">05</div>
-        <div data-page-node-id="EMgD35ZCH30vXVKfhvQy9m">
-          <div class="cap-item-title" data-page-node-id="7cbXCRIyb4d658FAy8seWl">后期 / 交付</div>
-          <div class="cap-item-desc" data-page-node-id="c0rH5StpMiRjKo9E94mMyr">剪辑 · 字幕 · 声音 · BGM · 视频包装 · 平台交付</div>
-          <div class="cap-tools" data-page-node-id="post-tools">剪映 / FFmpeg / Python</div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="wrap cap-bottom" id="contact" data-page-node-id="contact-bar">
-    <div class="contact-row" data-page-node-id="contact-row">
-      <span class="contact-label" data-page-node-id="contact-label">Contact / 联系</span>
-      <div class="contact-links" data-page-node-id="contact-links">
-        <a class="clink" href="mailto:x2288@foxmail.com" data-page-node-id="email-link"><span class="ci">Email</span> x2288@foxmail.com</a>
-        <a class="clink" href="tel:15819073036" data-page-node-id="phone-link"><span class="ci">Phone</span> 158 1907 3036</a>
-      </div>
-    </div>
-    <div class="qr-large" id="qrLarge" data-page-node-id="qr-large">
-      <img src="assets/wechat-qr.png" alt="微信二维码" class="qr-card" data-action="qr-zoom">
-      <span class="qr-caption">扫码添加微信</span>
-    </div>
-  </div>
-</section>
 
 <script src="assets/video-controls.js"></script>
 <script>
-/* masthead 滚动态 */
-const mh=document.getElementById('mast');
-if(mh)addEventListener('scroll',()=>mh.classList.toggle('scrolled',scrollY>20),{passive:true});
-/* 滚动揭示（不支持时直接全部显示，绝不留白） */
-(function(){
-  const els=document.querySelectorAll('.reveal');
-  if(!('IntersectionObserver' in window)){els.forEach(el=>el.classList.add('in'));return;}
-  const io=new IntersectionObserver(es=>es.forEach(en=>{
-    if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
-  }),{threshold:.15});
-  els.forEach(el=>io.observe(el));
-  setTimeout(()=>els.forEach(el=>el.classList.add('in')),4000);
-})();
-/* 占位提示（带空值保护，缺任一元素也不影响其余交互） */
-const bind=(id,fn)=>{const el=document.getElementById(id);if(el)el.addEventListener('click',fn);};
-const stop=e=>e.preventDefault();
-const toContact=()=>{const el=document.getElementById('contact');if(el)el.scrollIntoView({behavior:'smooth',block:'start'});};
+/* ================= 数据 ================= */
+// 视频作品：id / 封面 / 视频源 / 标题 / 类型 / 职责
+const VIDEOS={
+  v_coffee:{img:'assets/coffee-tvc/coffee-cover-card.jpg',src:'assets/coffee-tvc/coffee-tvc.mp4',title:'咖啡机 · 商业 TVC',type:'商业 TVC',role:'创意策划 / 分镜设计 / AI 视频制作 / 后期剪辑',group:'commercial',feature:true},
+  v_haiyanzhi:{img:'assets/haiyanzhi-cover.jpg',src:'assets/haiyanzhi-tvc.mp4',title:'海之言 · TVC 广告片',type:'商业 TVC',role:'创意策划 / AI 视频生成 / 后期包装',group:'commercial',feature:true},
+  v_mojing:{img:'assets/mojing-tvc/cover-card.jpg',src:'assets/mojing-tvc/mojing-tvc.mp4',title:'墨镜 · TVC 广告片',type:'商业 TVC',role:'视觉创意 / AI 视频制作 / 后期剪辑',group:'commercial'},
+  v_candle:{img:'assets/candle-tvc/cover-card.jpg',src:'assets/candle-tvc/candle-tvc.mp4',title:'香薰蜡烛 · TVC 广告片',type:'商业 TVC',role:'创意策划 / 视觉设计 / AI 视频制作',group:'commercial'},
+  v_werewolf:{img:'assets/werewolf-cover.jpg',src:'assets/werewolf-trailer.mp4',title:'《Rejected by the Alpha King》预告片',type:'短剧预告',role:'角色设计 / 分镜规划 / AI 视频生成 / 后期剪辑',group:'film',feature:true},
+  v_qingxian:{img:'assets/qingxian-tianbiao/cover-card.jpg',src:'assets/qingxian-tianbiao/qingxian-tianbiao.mp4',title:'《请先填表》动画短片',type:'AI 短片',role:'创意编剧 / 角色场景设计 / AI 生成 / 后期',group:'film'},
+  v_shumao:{img:'assets/shumao-tegong/cover-card.jpg',src:'assets/shumao-tegong/shumao-tegong.mp4',title:'《鼠猫特工》动画短片',type:'AI 短片',role:'角色设计 / 分镜 / AI 视频制作 / 后期',group:'film'},
+  v_fan:{img:'assets/feed-ecom/cover-card.jpg',src:'assets/feed-ecom/feed-ecom.mp4',title:'桌面制冷小风扇 · AI 信息流',type:'AI 信息流',role:'视觉策划 / AI 视频生成 / 后期剪辑',group:'feed'},
+  v_lint:{img:'assets/feed-lintroller/cover-card.jpg',src:'assets/feed-lintroller/feed-lintroller.mp4',title:'粘毛滚轮 · AI 信息流',type:'AI 信息流',role:'场景设计 / AI 视频生成 / 后期剪辑',group:'feed'},
+  v_dryer:{img:'assets/feed-hairdryer/cover-card.jpg',src:'assets/feed-hairdryer/feed-hairdryer.mp4',title:'吹风机《吹发的秘密》· AI 信息流',type:'AI 信息流',role:'创意策划 / AI 视频生成 / 配音与后期',group:'feed'},
+  v_razor:{img:'assets/feed-razor/cover-card.jpg',src:'assets/feed-razor/feed-razor.mp4',title:'剃须刀 · AI 信息流',type:'AI 信息流',role:'场景设计 / AI 视频生成 / 后期剪辑',group:'feed'},
+  v_candleFeed:{img:'assets/feed-candle/cover-card.jpg',src:'assets/feed-candle/feed-candle.mp4',title:'香薰蜡烛 · AI 信息流',type:'AI 信息流',role:'视觉策划 / AI 视频生成 / 后期剪辑',group:'feed'},
+  v_cream:{img:'assets/feed-cream/cover-card.jpg',src:'assets/feed-cream/feed-cream.mp4',title:'LUMENE 面霜 · AI 信息流',type:'AI 信息流',role:'视觉策划 / AI 视频生成 / 后期剪辑',group:'feed'},
+  v_dh:{img:'assets/digital-human/cover-card.jpg',src:'assets/digital-human/digital-human.mp4',title:'桌面小风扇 · AI 数字人种草短片',type:'AI 数字人',role:'数字人设计 / 脚本 / AI 视频制作 / 后期',group:'feed'},
+  v_shampoo:{img:'assets/shampoo-tvc/cover-card.jpg',src:'assets/shampoo-tvc/shampoo-tvc.mp4',title:'洗发水 · 海外 AI 数字人',type:'AI 数字人',role:'数字人设计 / AI 视频生成 / 后期包装',group:'feed'},
+  v_yunyou:{img:'assets/yunyou-xiaohe/yunyou-cover-card.jpg',src:'assets/yunyou-xiaohe/yunyou-showreel.mp4',title:'云游小河 · 文旅 IP 概念片',type:'原创 IP',role:'角色设计 / 世界观设定 / AI 视频制作',group:'ip'}
+};
+// 电商套图（图片画廊）
+const GALLERIES={
+  g_sanag:{img:'assets/sanag-x6s/sanag-cover-card.jpg',title:'Sanag 蓝牙音响 · 产品视觉',type:'电商套图',role:'主图 / Banner / 细节 / 场景套图',group:'ecom',images:[
+    'assets/sanag-x6s/sanag-01-cover.jpg','assets/sanag-x6s/sanag-02-banner.jpg','assets/sanag-x6s/sanag-03-coating.jpg','assets/sanag-x6s/sanag-04-detail.jpg','assets/sanag-x6s/sanag-05-light.jpg','assets/sanag-x6s/sanag-06-sound.jpg','assets/sanag-x6s/sanag-07-connect.jpg','assets/sanag-x6s/sanag-08-battery.jpg']},
+  g_lumene:{img:'assets/lumene/lumene-cover-card.jpg',title:'LUMENE 北欧补水面霜 · 产品视觉',type:'电商套图',role:'主图 / 品牌 / 成分 / 场景套图',group:'ecom',images:[
+    'assets/lumene/lumene-01-cover.jpg','assets/lumene/lumene-02-brand.jpg','assets/lumene/lumene-03-banner.jpg','assets/lumene/lumene-04-hydra72.jpg','assets/lumene/lumene-05-gel.jpg','assets/lumene/lumene-06-vegan.jpg','assets/lumene/lumene-07-spring.jpg','assets/lumene/lumene-08-birch.jpg','assets/lumene/lumene-09-usage.jpg','assets/lumene/lumene-10-cta.jpg']},
+  g_carslan:{img:'assets/carslan/carslan-cover-card.jpg',title:'卡姿兰口红 · 产品视觉',type:'电商套图',role:'主图 / 色号 / 质地 / 礼盒套图',group:'ecom',images:[
+    'assets/carslan/carslan-01-cover.jpg','assets/carslan/carslan-02-banner.jpg','assets/carslan/carslan-03-package.jpg','assets/carslan/carslan-04-pigment.jpg','assets/carslan/carslan-05-matte.jpg','assets/carslan/carslan-06-longwear.jpg','assets/carslan/carslan-07-scene.jpg','assets/carslan/carslan-08-shades.jpg','assets/carslan/carslan-09-texture.jpg','assets/carslan/carslan-10-gift.jpg','assets/carslan/carslan-11-cta.jpg']},
+  g_mijia:{img:'assets/mijia-luggage/mijia-cover-card.jpg',title:'米家行李箱 · 产品视觉',type:'电商套图',role:'主图 / 结构 / 细节 / 场景套图',group:'ecom',images:[
+    'assets/mijia-luggage/mijia-01-cover.jpg','assets/mijia-luggage/mijia-02-banner.jpg','assets/mijia-luggage/mijia-03-sizes.jpg','assets/mijia-luggage/mijia-04-shell.jpg','assets/mijia-luggage/mijia-05-frame.jpg','assets/mijia-luggage/mijia-06-wheel.jpg','assets/mijia-luggage/mijia-07-lock.jpg','assets/mijia-luggage/mijia-08-drywet.jpg','assets/mijia-luggage/mijia-09-detail.jpg','assets/mijia-luggage/mijia-10-scene-biz.jpg','assets/mijia-luggage/mijia-11-scene-global.jpg','assets/mijia-luggage/mijia-12-scene-train.jpg','assets/mijia-luggage/mijia-13-scene-hotel.jpg','assets/mijia-luggage/mijia-14-scene-city.jpg']},
+  g_supor:{img:'assets/supor-knife/supor-cover-card.jpg',title:'苏泊尔斩切刀 · 产品视觉',type:'电商套图',role:'主图 / 工艺 / 细节 / 场景套图',group:'ecom',images:[
+    'assets/supor-knife/supor-02-banner.jpg','assets/supor-knife/supor-03-two-purpose.jpg','assets/supor-knife/supor-04-edge.jpg','assets/supor-knife/supor-05-steel.jpg','assets/supor-knife/supor-06-handle.jpg','assets/supor-knife/supor-07-size.jpg','assets/supor-knife/supor-08-scene.jpg','assets/supor-knife/supor-09-cta.jpg']},
+  g_chair:{img:'assets/jingyu-chair/jingyu-cover-card.jpg',title:'人体工学椅 · 产品视觉',type:'电商套图',role:'主图 / 功能 / 结构 / 场景套图',group:'ecom',images:[
+    'assets/jingyu-chair/jingyu-02-banner.jpg','assets/jingyu-chair/jingyu-03-lumbar.jpg','assets/jingyu-chair/jingyu-04-back.jpg','assets/jingyu-chair/jingyu-05-adjust.jpg','assets/jingyu-chair/jingyu-06-base.jpg','assets/jingyu-chair/jingyu-07-recline.jpg']}
+};
+// 云游小河 IP 图片画廊
+const IP_GALLERY={
+  img:'assets/yunyou-xiaohe/yunyou-main-poster.jpg',title:'云游小河 · 文旅 IP 视觉设定',type:'原创 IP',
+  role:'角色三视图 / 表情设定 / 世界观场景 / 应用延展',
+  images:['assets/yunyou-xiaohe/yunyou-main-poster.jpg','assets/yunyou-xiaohe/yunyou-character-sheet.jpg','assets/yunyou-xiaohe/yunyou-expressions.jpg','assets/yunyou-xiaohe/yunyou-relations.jpg','assets/yunyou-xiaohe/yunyou-behavior.jpg','assets/yunyou-xiaohe/yunyou-worldview-scene.jpg','assets/yunyou-xiaohe/yunyou-application.jpg','assets/yunyou-xiaohe/yunyou-extra-01.jpg','assets/yunyou-xiaohe/yunyou-extra-02.jpg','assets/yunyou-xiaohe/yunyou-extra-03.jpg','assets/yunyou-xiaohe/yunyou-extra-04.jpg','assets/yunyou-xiaohe/yunyou-extra-05.jpg']
+};
 
-/* 作品分类筛选：胶囊分类条，点分类只看该类，下方说明行显示「分类 · 描述：共 N 件作品」 */
-(function(){
-  const bar=document.getElementById('filterbar');
-  if(!bar)return;
-  const pills=bar.querySelectorAll('.fpill');
-  const grid=document.querySelector('.works-grid');
-  const cards=document.querySelectorAll('.works-grid .card');
-  const fnote=document.getElementById('fnote');
-  const CATMETA={
-    commercial:{label:'电商TVC',desc:'品牌 TVC 广告片与种草成片，覆盖产品营销与海外投放'},
-    aishop:{label:'信息流与数字人',desc:'AI 数字人出镜成片与电商信息流短视频，覆盖真人感讲解与投放素材'},
-    ecom:{label:'电商套图',desc:'主图、Banner、详情页与海报，覆盖多品类卖货素材'},
-    film:{label:'短片短剧',desc:'叙事动画与短剧成片，从分镜到后期全流程'},
-    ip:{label:'原创IP+音乐',desc:'角色三视图与世界观场景，以及 AI 音乐与歌词可视化播放器，在线试听'},
-    workflow:{label:'ComfyUI 工作流',desc:'ComfyUI 节点流程与多角度输出方案'}
-  };
-  function apply(f){
-    pills.forEach(p=>p.classList.toggle('active',p.dataset.filter===f));
-    let visible=0;
-    cards.forEach(c=>{
-      const show=(c.dataset.cat===f);
-      c.style.display=show?'':'none';
-      if(show){c.classList.add('in');visible++;}          /* 筛选后立即可见，避免被滚动揭示卡住 */
-    });
-    if(grid){grid.classList.toggle('few',visible<=2 && f!=='ip');grid.classList.toggle('grid2',f==='aishop'||f==='commercial'||f==='ip');}
-    const meta=CATMETA[f]||{label:f,desc:''};
-    if(fnote)fnote.innerHTML='<b>'+meta.label+'</b> · '+meta.desc+'：共 '+visible+' 件作品';
-  }
-  pills.forEach(p=>p.addEventListener('click',()=>apply(p.dataset.filter)));
-  window.pfApply=apply;  /* 供返回恢复逻辑复用 */
-  /* 进入网站默认聚焦第一个分类（无「全部」，不默认全显） */
-  const def=bar.querySelector('.fpill.active')||pills[0];
-  apply(def.dataset.filter);
+function workCard(o,kind,id){
+  const el=document.createElement('div');
+  el.className='work reveal '+(o.feature?'feature':(window.__span||'span4'));
+  el.dataset.kind=kind;el.dataset.id=id;el.setAttribute('role','button');el.setAttribute('tabindex','0');
+  el.innerHTML='<div class="work-media"><img src="'+o.img+'" alt="'+o.title+'" loading="lazy">'+
+    '<span class="work-badge">'+o.type+'</span>'+
+    (kind==='video'?'<div class="work-play"><i>▶</i></div>':'')+
+    '</div><div class="work-meta"><h3>'+o.title+'</h3><div class="type">'+o.type+'</div><div class="role">'+o.role+'</div></div>';
+  el.addEventListener('click',()=>kind==='video'?openVideo(id):openGallery(kind==='ip'?IP_GALLERY:GALLERIES[id]));
+  el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click();}});
+  return el;
+}
+function blockLabel(n,title,count){
+  const d=document.createElement('div');d.className='block-label reveal';
+  d.innerHTML='<span class="n">'+n+'</span><h3>'+title+'</h3><span class="line"></span><span class="cnt">'+count+' 件</span>';
+  return d;
+}
+(function renderWorks(){
+  const grid=document.getElementById('worksGrid');
+  // A. 商业广告与产品视觉
+  grid.appendChild(blockLabel('A','商业广告 / 产品视觉',10));
+  window.__span='span6';
+  ['v_coffee','v_haiyanzhi'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
+  window.__span='span4';
+  ['v_mojing','v_candle','v_fan'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
+  window.__span='span4';
+  ['g_sanag','g_lumene','g_carslan','g_mijia','g_supor','g_chair'].forEach(id=>grid.appendChild(workCard(GALLERIES[id],'image',id)));
+  // B. AI 影视与短片
+  grid.appendChild(blockLabel('B','AI 影视与短片',3));
+  window.__span='span4';
+  ['v_werewolf','v_qingxian','v_shumao'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
+  // C. 创意项目与原创 IP / 信息流与数字人
+  grid.appendChild(blockLabel('C','创意项目 / 原创 IP',1));
+  window.__span='span6';
+  grid.appendChild(workCard(VIDEOS.v_yunyou,'video','v_yunyou'));
+  grid.appendChild(workCard(IP_GALLERY,'ip','ip'));
+  const musicAnchor=document.createElement('div');musicAnchor.id='musicAnchor';musicAnchor.style.gridColumn='1/13';grid.appendChild(musicAnchor);
+  grid.appendChild(blockLabel('D','AI 信息流与数字人',8));
+  window.__span='span3';
+  ['v_lint','v_dryer','v_razor','v_candleFeed','v_cream','v_dh','v_shampoo'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
 })();
 
-/* 跨页滚动位置保持：从二级界面返回时，停留在点击进入的位置（不回顶、不重载） */
-(function(){
-  try{ history.scrollRestoration='manual'; }catch(e){}
-  const KEY='pf:scroll', FKEY='pf:filter', RKEY='pf:fromCase';
-  /* 点击进入二级界面：记录当前位置与当前筛选状态 */
-  document.addEventListener('click',function(e){
-    if(!(e.target&&e.target.closest))return;
-    const a=e.target.closest('a[href^="case-"]');
-    /* 视频作品走弹窗播放，不跳二级页，不记录跨页状态 */
-    if(a&&window.__VIDEO_CARDS__&&window.__VIDEO_CARDS__.has(a.id))return;
-    if(a){
-      try{
-        sessionStorage.setItem(KEY,String(window.scrollY));
-        const act=document.querySelector('#filterbar .fpill.active');
-        sessionStorage.setItem(FKEY,act?act.dataset.filter:'aishop');
-        sessionStorage.setItem(RKEY,'1');
-      }catch(err){}
-    }
+(function renderWorkflow(){
+  const grid=document.getElementById('workflowGrid');
+  const w1=document.createElement('div');w1.className='wf reveal';
+  w1.innerHTML='<div class="wf-head"><h3>融图打光工作流</h3><p>让产品自然融入真实场景，并重建统一光照，解决 AI 生成图「贴上去」的违和感。</p></div>'+
+    '<div class="wf-item"><div class="wf-pair">'+
+      '<figure><img src="assets/comfy-ic-light/before-coffee.jpg" loading="lazy"><figcaption>输入 · 原始素材</figcaption></figure>'+
+      '<figure><img src="assets/comfy-ic-light/after-coffee.jpg" loading="lazy"><figcaption>输出 · 融图结果</figcaption></figure>'+
+    '</div><div class="cap"><h4>咖啡机场景融图</h4><p>产品与场景光影统一，边缘自然过渡。</p></div></div>'+
+    '<div class="wf-flow"><div class="flow-row"><div class="k">输入</div><div class="v">产品图 + 场景参考</div></div>'+
+      '<div class="flow-row"><div class="k">处理</div><div class="v">主体抠取 / 透视匹配 / 光照重建 / 色调统一</div></div>'+
+      '<div class="flow-row"><div class="k">输出</div><div class="v">可直接用于投放的场景合成图</div></div>'+
+      '<div class="flow-row"><div class="k">延展</div><div class="v">椅类 / 车载 / 咖啡等多品类复用</div></div></div>';
+  const w1b=document.createElement('div');w1b.className='wf reveal';
+  w1b.innerHTML='<div class="wf-wide"><img src="assets/comfy-ic-light/wf-coffee-workflow.jpg" loading="lazy"></div>';
+  const w2=document.createElement('div');w2.className='wf reveal';
+  w2.innerHTML='<div class="wf-head"><h3>多角度角色资产工作流</h3><p>以角色参考图锁定身份，再用视角控制逐向生成，最后做一致性校验，确保四视图是「同一个人」。</p></div>'+
+    '<div class="wf-item"><div class="wf-pair">'+
+      '<figure><img src="assets/multiview-workflow/mv-front.jpg" loading="lazy"><figcaption>正面</figcaption></figure>'+
+      '<figure><img src="assets/multiview-workflow/mv-side.jpg" loading="lazy"><figcaption>侧面</figcaption></figure>'+
+    '</div><div class="cap"><h4>同一角色 · 多视角一致</h4><p>脸型、发型、服装、体型、风格五要素逐项对齐。</p></div></div>'+
+    '<div class="wf-flow"><div class="flow-row"><div class="k">输入</div><div class="v">角色参考图</div></div>'+
+      '<div class="flow-row"><div class="k">处理</div><div class="v">身份锁定 / 视角控制 / 逐向生成</div></div>'+
+      '<div class="flow-row"><div class="k">校验</div><div class="v">脸型 · 发型 · 服装 · 体型 · 风格</div></div>'+
+      '<div class="flow-row"><div class="k">输出</div><div class="v">可用于设定集与多镜头生产的四视图</div></div></div>';
+  const w2b=document.createElement('div');w2b.className='wf reveal';
+  w2b.innerHTML='<div class="wf-wide"><img src="assets/multiview-workflow/wf-overall.jpg" loading="lazy"></div>';
+  [w1,w1b,w2,w2b].forEach(x=>grid.appendChild(x));
+})();
+
+/* ================= 音乐播放器 ================= */
+const SONGS=[
+  {id:'s1',title:'时光来信',src:'lyric-player/song.mp3',cover:'assets/ai-music/cover-card.jpg',
+   lyric:'lyric-player/index.html'},
+  {id:'s2',title:'旧便签',src:'lyric-player-4/song.mp3',cover:'assets/ai-music/cover-jiubianqian.jpg',lyric:''}
+];
+(function renderMusic(){
+  // 插入到创意 IP 区块的占位符处
+  const anchor=document.getElementById('musicAnchor')||document.getElementById('worksGrid');
+  const box=document.createElement('div');box.className='music-grid reveal';box.id='musicGrid';
+  SONGS.forEach(s=>{
+    const el=document.createElement('div');el.className='music';
+    el.innerHTML='<div class="music-cover"><img src="'+s.cover+'" alt="'+s.title+'" loading="lazy"></div>'+
+      '<div class="music-body"><h3>'+s.title+'</h3><div class="type">AI 音乐 · 歌词可视化</div>'+
+      '<div class="music-ctrl"><button class="music-btn" data-id="'+s.id+'" aria-label="播放">▶</button>'+
+      '<div class="music-bar" data-bar="'+s.id+'"><span></span></div>'+
+      '<div class="music-time" data-time="'+s.id+'">00:00</div></div>'+
+      (s.lyric?'':'')+'</div>';
+    box.appendChild(el);
   });
-  /* 兜底：离开首页（含浏览器返回按钮）时也记录位置 */
-  window.addEventListener('pagehide',function(){
-    try{ sessionStorage.setItem(KEY,String(window.scrollY)); }catch(err){}
+  anchor.appendChild(box);
+})();
+const audios={};
+function fmtTime(t){if(!isFinite(t)||t<0)t=0;const m=Math.floor(t/60),s=Math.floor(t%60);return(m<10?'0':'')+m+':'+(s<10?'0':'')+s;}
+document.querySelectorAll('.music-btn').forEach(btn=>{
+  const id=btn.dataset.id,song=SONGS.find(s=>s.id===id);
+  let a=audios[id];if(!a){a=new Audio(song.src);audios[id]=a;}
+  const bar=document.querySelector('[data-bar="'+id+'"] span');
+  const timeEl=document.querySelector('[data-time="'+id+'"]');
+  a.addEventListener('timeupdate',()=>{
+    const p=a.duration?a.currentTime/a.duration*100:0;bar.style.width=p+'%';timeEl.textContent=fmtTime(a.currentTime);
   });
-  function restore(){
-    let from=false;
-    try{
-      from = sessionStorage.getItem(RKEY)==='1'
-          || (document.referrer && /\/case-/.test(document.referrer));
-    }catch(err){}
-    if(!from) return;
-    let y=0,f='aishop';
-    try{ y=parseInt(sessionStorage.getItem(KEY)||'0',10)||0; f=sessionStorage.getItem(FKEY)||'aishop'; }catch(err){}
-    /* 先还原筛选，保证布局与记录的滚动位置一致 */
-    try{
-      if(window.pfApply){ window.pfApply(f); }
-      else{
-        const pills=document.querySelectorAll('#filterbar .fpill');
-        const grid=document.querySelector('.works-grid');
-        const cards=document.querySelectorAll('.works-grid .card');
-        let visible=0;
-        pills.forEach(p=>p.classList.toggle('active',p.dataset.filter===f));
-        cards.forEach(c=>{const show=(c.dataset.cat===f);c.style.display=show?'':'none';if(show){c.classList.add('in');visible++;}});
-        if(grid){grid.classList.toggle('few',visible<=2 && f!=='ip');grid.classList.toggle('grid2',f==='aishop'||f==='commercial'||f==='ip');}
-      }
-    }catch(err){}
-    /* 瞬时定位（避开平滑滚动动画），并在图片加载导致高度变化后再次校正 */
-    const go=function(){ try{document.documentElement.style.scrollBehavior='auto';}catch(e){}
-      window.scrollTo(0,y);
-      try{document.documentElement.style.scrollBehavior='';}catch(e){} };
-    go(); requestAnimationFrame(go); setTimeout(go,200); setTimeout(go,600);
-    try{ sessionStorage.removeItem(RKEY); }catch(err){}
-  }
-  if(document.readyState==='complete') restore();
-  else window.addEventListener('load',restore);
-})();
+  a.addEventListener('ended',()=>{btn.textContent='▶';btn.setAttribute('aria-label','播放');});
+  btn.addEventListener('click',e=>{
+    e.preventDefault();
+    Object.keys(audios).forEach(k=>{if(k!==id&&!audios[k].paused){audios[k].pause();const b=document.querySelector('.music-btn[data-id="'+k+'"]');if(b){b.textContent='▶';b.setAttribute('aria-label','播放');}}});
+    if(a.paused){const p=a.play();if(p&&p.catch)p.catch(()=>{});btn.textContent='❚❚';btn.setAttribute('aria-label','暂停');}
+    else{a.pause();btn.textContent='▶';btn.setAttribute('aria-label','播放');}
+  });
+});
+document.querySelectorAll('.music-bar').forEach(bar=>{
+  const id=bar.dataset.bar,a=audios[id];if(!a)return;
+  bar.addEventListener('click',e=>{
+    if(!isFinite(a.duration)||!a.duration)return;
+    const r=bar.getBoundingClientRect();a.currentTime=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*a.duration;
+  });
+});
 
-/* 微信二维码点击放大 */
+/* ================= 视频弹窗 ================= */
 (function(){
-  const qr=document.querySelector('[data-action="qr-zoom"]');
-  if(!qr)return;
-  const modal=document.createElement('div');
-  modal.className='qr-modal';
-  modal.innerHTML='<span class="qr-close">&times;</span><img src="assets/wechat-qr.png" alt="微信二维码">';
+  const modal=document.createElement('div');modal.className='v-modal';
+  modal.innerHTML='<button class="v-modal-close" aria-label="关闭">&times;</button>'+
+    '<div class="v-modal-inner"><div class="v-modal-head"><span class="v-modal-title"></span><span class="v-modal-cat"></span></div>'+
+    '<div class="vmv"><video playsinline webkit-playsinline preload="none"></video></div>'+
+    '<div class="v-modal-hint">按 ESC 或点击空白处关闭 · 关闭后自动停止播放</div></div>';
   document.body.appendChild(modal);
-  const open=(e)=>{if(e)e.preventDefault();modal.classList.add('active');};
-  const close=(e)=>{if(e)e.stopPropagation();modal.classList.remove('active');};
-  qr.addEventListener('click',open);
-  modal.addEventListener('click',close);
-  modal.querySelector('.qr-close').addEventListener('click',close);
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
-})();
-
-/* 视频作品：点击卡片不再跳二级页，弹窗原地播放 */
-(function(){
-  /* 卡片 id → 视频源 / 标题 / 角标。要恢复某作品跳转二级页，删掉对应一行即可 */
-  const VIDEOS={
-    case5:{src:'assets/werewolf-trailer.mp4',title:'《Rejected by the Alpha King》预告片',cat:'短片 · 短剧'},
-    case6:{src:'assets/yunyou-xiaohe/yunyou-showreel.mp4',title:'云游小河旅游小精灵',cat:'原创 IP'},
-    case7:{src:'assets/haiyanzhi-tvc.mp4',title:'海之言 · TVC 广告片',cat:'电商TVC'},
-    case11:{src:'assets/coffee-tvc/coffee-tvc.mp4',title:'咖啡机 · TVC 广告片',cat:'电商TVC'},
-    case12:{src:'assets/mojing-tvc/mojing-tvc.mp4',title:'墨镜 · TVC 广告片',cat:'电商TVC'},
-    case15:{src:'assets/candle-tvc/candle-tvc.mp4',title:'香薰蜡烛 · TVC 广告片',cat:'电商TVC'},
-    case13:{src:'assets/qingxian-tianbiao/qingxian-tianbiao.mp4',title:'《请先填表》动画短片',cat:'短片 · 短剧'},
-    case14:{src:'assets/shumao-tegong/shumao-tegong.mp4',title:'《鼠猫特工》动画短片',cat:'动画短片 · 叙事'},
-    case16:{src:'assets/digital-human/digital-human.mp4',title:'桌面小风扇 · AI 数字人种草短片',cat:'数字人'},
-    case17:{src:'assets/shampoo-tvc/shampoo-tvc.mp4',title:'洗发水 · 海外 AI 数字人',cat:'数字人'},
-    case21:{src:'assets/feed-ecom/feed-ecom.mp4',title:'桌面制冷小风扇 · 信息流视频',cat:'信息流'},
-    case24:{src:'assets/feed-lintroller/feed-lintroller.mp4',title:'粘毛滚轮 · 信息流视频',cat:'信息流'},
-    case25:{src:'assets/feed-hairdryer/feed-hairdryer.mp4',title:'吹风机《吹发的秘密》· AI信息流',cat:'信息流 · 数字人'},
-    case26:{src:'assets/feed-razor/feed-razor.mp4',title:'剃须刀 · 信息流视频',cat:'信息流'},
-    case22:{src:'assets/feed-candle/feed-candle.mp4',title:'香薰蜡烛 · 信息流视频',cat:'信息流'},
-    case23:{src:'assets/feed-cream/feed-cream.mp4',title:'LUMENE 面霜 · 信息流视频',cat:'信息流'}
-  };
-  const modal=document.createElement('div');
-  modal.className='v-modal';
-  modal.innerHTML='<span class="v-modal-close">&times;</span>'+
-    '<div class="v-modal-inner">'+
-      '<div class="v-modal-head"><span class="v-modal-title"></span><span class="v-modal-cat"></span></div>'+
-      '<div class="vmv"><video playsinline webkit-playsinline preload="none"></video></div>'+
-      '<div class="v-modal-hint">按 ESC 或点击空白处关闭 · 关闭后自动停止播放</div>'+
-    '</div>';
-  document.body.appendChild(modal);
-  window.__VIDEO_CARDS__=new Set(Object.keys(VIDEOS));
   const video=modal.querySelector('video');
-  const titleEl=modal.querySelector('.v-modal-title');
-  const catEl=modal.querySelector('.v-modal-cat');
-  let currentCard=null;
   function close(){
     if(!modal.classList.contains('active'))return;
-    modal.classList.remove('active');
-    video.pause();video.removeAttribute('controls');video.removeAttribute('src');video.load();
-    currentCard=null;
+    modal.classList.remove('active');video.pause();video.removeAttribute('src');video.load();
   }
-  function open(card){
-    const info=VIDEOS[card.id];
-    if(!info)return;
-    currentCard=card;
-    titleEl.textContent=info.title;
-    catEl.textContent=info.cat;
-    video.src=info.src;
-    // 不用原生 controls：自定义底栏（含倍速）由 video-controls.js 提供
+  window.openVideo=function(id){
+    const o=VIDEOS[id];if(!o)return;
+    modal.querySelector('.v-modal-title').textContent=o.title;
+    modal.querySelector('.v-modal-cat').textContent=o.type;
+    video.src=o.src;
     if(window.__initVideoRate)window.__initVideoRate();
     modal.classList.add('active');
     const p=video.play();if(p&&p.catch)p.catch(()=>{});
-  }
-  document.querySelectorAll('.works-grid .card').forEach(card=>{
-    if(!VIDEOS[card.id])return;
-    card.setAttribute('role','button');
-    card.setAttribute('tabindex','0');
-    card.addEventListener('click',e=>{e.preventDefault();open(card);});
-    card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(card);}});
-  });
+  };
   modal.addEventListener('click',e=>{if(e.target===modal||e.target.classList.contains('v-modal-inner')||e.target.classList.contains('v-modal-hint'))close();});
   modal.querySelector('.v-modal-close').addEventListener('click',close);
   document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
 })();
-</script>
 
-<style>
-.mbar{display:none}
-@media(max-width:760px){
-  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;
-    background:rgba(12,10,8,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-    border-top:1px solid var(--rule-strong);
-    padding:9px 14px calc(9px + env(safe-area-inset-bottom));gap:8px;align-items:center;justify-content:center}
-  .mbar a{flex:1;max-width:150px;text-align:center;font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;
-    color:var(--paper);border:1px solid var(--rule-strong);padding:10px 0;border-radius:100px;
-    text-decoration:none;-webkit-tap-highlight-color:transparent}
-  .mbar a.mb-wx{color:var(--accent);border-color:var(--accent)}
-  body{padding-bottom:66px}
-}
-</style>
-
-<div class="mbar">
-  <a href="mailto:x2288@foxmail.com">邮箱</a>
-  <a href="tel:15819073036">电话</a>
-  <a href="#" class="mb-wx" id="mbwx">微信</a>
-</div>
-
-<script>
+/* ================= 图片画廊 ================= */
 (function(){
-  var wx=document.getElementById('mbwx');
-  if(!wx)return;
-  wx.addEventListener('click',function(e){
-    e.preventDefault();
-    var qr=document.querySelector('[data-action="qr-zoom"]');
-    if(qr){ qr.click(); }
-  });
-})();
-</script>
-
-<script>
-(function(){
-  var buttons=document.querySelectorAll('.mplay');
-  if(!buttons.length)return;
-  var current=null,curBtn=null,curCard=null;
-  function reset(btn){btn.classList.remove('playing');btn.textContent='▶ 播放歌曲';if(curCard)curCard.classList.remove('show-lyr');}
-  buttons.forEach(function(btn){
-    var audio=null;
-    var card=btn.closest('.card');
-    btn.addEventListener('click',function(e){
-      e.preventDefault();
-      e.stopPropagation();
-      if(current&&current!==audio){current.pause();reset(curBtn);current=null;curBtn=null;curCard=null;}
-      if(!audio){audio=new Audio(btn.getAttribute('data-src'));audio.addEventListener('ended',function(){reset(btn);if(current===audio)current=null;curCard=null;});
-        audio.addEventListener('timeupdate',function(){
-          var t=audio.currentTime*1000;
-          var rows=card.querySelectorAll('.lrow[data-time]');
-          var active=null;
-          for(var i=0;i<rows.length;i++){
-            var rt=+rows[i].getAttribute('data-time');
-            if(rt<=t)active=rows[i];else break;
-          }
-          for(var j=0;j<rows.length;j++)rows[j].classList.remove('active');
-          if(active&&!active.classList.contains('tag')){
-            active.classList.add('active');
-            var lb=active.parentElement;
-            var top=active.offsetTop-lb.clientHeight/2+active.clientHeight/2;
-            lb.scrollTop=top;
-          }
-        });
-      }
-      if(audio.paused){
-        audio.play();
-        btn.classList.add('playing');
-        btn.textContent='⏸ 暂停';
-        card.classList.add('show-lyr');
-        current=audio;curBtn=btn;curCard=card;
-      }else{
-        audio.pause();
-        reset(btn);
-        if(current===audio)current=null;curCard=null;
-      }
-    });
-  });
-})();
-</script>
-
-<script>
-(function(){
-  var els=document.querySelectorAll('.thumb[data-bg]');
-  function loadThumb(el){
-    var src=el.getAttribute('data-bg');if(!src)return;
-    var img=new Image();
-    img.onload=function(){el.style.background="url('"+src+"') center/cover no-repeat";el.classList.add('loaded');};
-    img.onerror=function(){el.classList.add('loaded');};
-    img.src=src;
+  const modal=document.createElement('div');modal.className='gal-modal';
+  modal.innerHTML='<div class="gal-top"><div><span class="t"></span><span class="c"></span></div><button class="gal-close" aria-label="关闭">&times;</button></div>'+
+    '<div class="gal-stage"><button class="gal-nav prev" aria-label="上一张">‹</button><img alt=""><button class="gal-nav next" aria-label="下一张">›</button></div>'+
+    '<div class="gal-thumbs"></div>';
+  document.body.appendChild(modal);
+  const img=modal.querySelector('.gal-stage img'),thumbs=modal.querySelector('.gal-thumbs');
+  let list=[],cur=0;
+  function show(i){
+    cur=(i+list.length)%list.length;img.src=list[cur];
+    modal.querySelector('.gal-top .c').textContent=(cur+1)+' / '+list.length;
+    thumbs.querySelectorAll('img').forEach((t,k)=>t.classList.toggle('on',k===cur));
+    const on=thumbs.querySelector('img.on');if(on)on.scrollIntoView({block:'nearest',inline:'center'});
   }
-  if(!('IntersectionObserver' in window)){els.forEach(loadThumb);return;}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){loadThumb(e.target);io.unobserve(e.target);}});},{rootMargin:'300px 0px'});
-  els.forEach(function(el){io.observe(el);});
+  window.openGallery=function(o){
+    if(!o||!o.images||!o.images.length)return;
+    list=o.images;modal.querySelector('.gal-top .t').textContent=o.title;
+    thumbs.innerHTML='';list.forEach((src,i)=>{const t=document.createElement('img');t.src=src;t.loading='lazy';t.addEventListener('click',()=>show(i));thumbs.appendChild(t);});
+    modal.classList.add('active');show(0);
+  };
+  function close(){modal.classList.remove('active');}
+  modal.querySelector('.gal-close').addEventListener('click',close);
+  modal.querySelector('.gal-nav.prev').addEventListener('click',e=>{e.stopPropagation();show(cur-1);});
+  modal.querySelector('.gal-nav.next').addEventListener('click',e=>{e.stopPropagation();show(cur+1);});
+  modal.querySelector('.gal-stage').addEventListener('click',e=>{if(e.target===img)close();});
+  document.addEventListener('keydown',e=>{
+    if(!modal.classList.contains('active'))return;
+    if(e.key==='Escape')close();
+    else if(e.key==='ArrowLeft')show(cur-1);
+    else if(e.key==='ArrowRight')show(cur+1);
+  });
+})();
+
+/* ================= 二维码放大 ================= */
+(function(){
+  const qr=document.querySelector('[data-action="qr-zoom"]');if(!qr)return;
+  const modal=document.createElement('div');modal.className='qr-modal';
+  modal.innerHTML='<span class="x">&times;</span><img src="assets/wechat-qr.png" alt="微信二维码">';
+  document.body.appendChild(modal);
+  const open=()=>modal.classList.add('active');
+  const close=()=>modal.classList.remove('active');
+  qr.addEventListener('click',open);qr.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+  modal.addEventListener('click',close);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+  const wx=document.getElementById('mbwx');if(wx)wx.addEventListener('click',e=>{e.preventDefault();open();});
+})();
+
+/* ================= 滚动动效 / 导航高亮 ================= */
+(function(){
+  const mh=document.getElementById('mast');
+  addEventListener('scroll',()=>mh.classList.toggle('scrolled',scrollY>20),{passive:true});
+  const els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(el=>el.classList.add('in'));}
+  else{
+    const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}}),{threshold:.08});
+    els.forEach(el=>io.observe(el));
+    setTimeout(()=>els.forEach(el=>el.classList.add('in')),4000);
+  }
+  const links=document.querySelectorAll('.mh-nav a');
+  const secs=[...links].map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if('IntersectionObserver' in window&&secs.length){
+    const so=new IntersectionObserver(es=>es.forEach(en=>{
+      if(en.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id));}
+    }),{rootMargin:'-30% 0px -60% 0px'});
+    secs.forEach(s=>so.observe(s));
+  }
 })();
 </script>
 </body>

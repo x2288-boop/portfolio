@@ -350,9 +350,9 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
       <span>AI 视频创作</span><span>商业广告</span><span>创意视觉设计</span><span>AI 影像短片</span><span>AI 工作流搭建</span><span>视频后期</span>
     </div>
     <div class="hero-reel">
-      <img src="assets/mojing-tvc/cover-card.jpg" alt="墨镜商业广告片">
+      <img src="assets/candle-tvc/cover-card.jpg" alt="香薰蜡烛商业广告片">
       <div class="hero-reel-ct">
-        <div class="t">墨镜 · 商业广告片</div>
+        <div class="t">香薰蜡烛 · 商业广告片</div>
         <div class="s">精选作品 · 商业 TVC</div>
       </div>
     </div>
@@ -521,9 +521,9 @@ const VIDEOS={
   v_haiyanzhi:{img:'assets/haiyanzhi-cover.jpg',src:'assets/haiyanzhi-tvc.mp4',title:'海之言 · TVC 广告片',type:'商业 TVC',role:'创意策划 / AI 视频生成 / 后期包装',group:'commercial',feature:true},
   v_mojing:{img:'assets/mojing-tvc/cover-card.jpg',src:'assets/mojing-tvc/mojing-tvc.mp4',title:'墨镜 · TVC 广告片',type:'商业 TVC',role:'视觉创意 / AI 视频制作 / 后期剪辑',group:'commercial'},
   v_candle:{img:'assets/candle-tvc/cover-card.jpg',src:'assets/candle-tvc/candle-tvc.mp4',title:'香薰蜡烛 · TVC 广告片',type:'商业 TVC',role:'创意策划 / 视觉设计 / AI 视频制作',group:'commercial'},
-  v_werewolf:{img:'assets/werewolf-cover.jpg',src:'assets/werewolf-trailer.mp4',title:'《Rejected by the Alpha King》预告片',type:'短剧预告',role:'角色设计 / 分镜规划 / AI 视频生成 / 后期剪辑',group:'film',feature:true},
+  v_werewolf:{img:'assets/werewolf-cover.jpg',src:'assets/werewolf-trailer.mp4',title:'《Rejected by the Alpha King》预告片',type:'短剧预告',role:'角色设计 / 分镜规划 / AI 视频生成 / 后期剪辑',group:'film'},
   v_qingxian:{img:'assets/qingxian-tianbiao/cover-card.jpg',src:'assets/qingxian-tianbiao/qingxian-tianbiao.mp4',title:'《请先填表》动画短片',type:'AI 短片',role:'创意编剧 / 角色场景设计 / AI 生成 / 后期',group:'film'},
-  v_shumao:{img:'assets/shumao-tegong/cover-card.jpg',src:'assets/shumao-tegong/shumao-tegong.mp4',title:'《鼠猫特工》动画短片',type:'AI 短片',role:'角色设计 / 分镜 / AI 视频制作 / 后期',group:'film'},
+  v_shumao:{img:'assets/shumao-tegong/cover-card.jpg',src:'assets/shumao-tegong/shumao-tegong.mp4',title:'《鼠猫特工》动画短片',type:'AI 短片',role:'角色设计 / 分镜 / AI 视频制作 / 后期',group:'film',feature:true},
   v_fan:{img:'assets/feed-ecom/cover-card.jpg',src:'assets/feed-ecom/feed-ecom.mp4',title:'桌面制冷小风扇 · AI 信息流',type:'AI 信息流',role:'视觉策划 / AI 视频生成 / 后期剪辑',group:'feed'},
   v_lint:{img:'assets/feed-lintroller/cover-card.jpg',src:'assets/feed-lintroller/feed-lintroller.mp4',title:'粘毛滚轮 · AI 信息流',type:'AI 信息流',role:'场景设计 / AI 视频生成 / 后期剪辑',group:'feed'},
   v_dryer:{img:'assets/feed-hairdryer/cover-card.jpg',src:'assets/feed-hairdryer/feed-hairdryer.mp4',title:'吹风机《吹发的秘密》· AI 信息流',type:'AI 信息流',role:'创意策划 / AI 视频生成 / 配音与后期',group:'feed'},
@@ -605,11 +605,11 @@ function blockLabel(n,title,count){
   grid.appendChild(workCard(GALLERIES.g_mijia,'image','g_mijia','span4'));
   grid.appendChild(workCard(GALLERIES.g_supor,'image','g_supor','span4'));
 
-  // E. AI 影视与短片 —— 预告片全幅，短片双列
+  // E. AI 影视与短片 —— 《鼠猫特工》全幅，短片双列
   grid.appendChild(blockLabel('E','AI 影视与短片',3));
-  grid.appendChild(workCard(VIDEOS.v_werewolf,'video','v_werewolf','feature'));
+  grid.appendChild(workCard(VIDEOS.v_shumao,'video','v_shumao','feature'));
   grid.appendChild(workCard(VIDEOS.v_qingxian,'video','v_qingxian','span6'));
-  grid.appendChild(workCard(VIDEOS.v_shumao,'video','v_shumao','span6'));
+  grid.appendChild(workCard(VIDEOS.v_werewolf,'video','v_werewolf','span6'));
 
   // F. 原创 IP 与创意项目 —— 文旅 IP 宽幅 + 设定画廊 + AI 音乐
   grid.appendChild(blockLabel('F','原创 IP 与创意项目',4));

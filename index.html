@@ -270,14 +270,16 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 .gal-top .c{font-family:var(--mono);font-size:11px;color:var(--faint);margin-left:12px}
 .gal-close{font-size:30px;color:var(--muted);cursor:pointer;line-height:1;background:none;border:0}
 .gal-close:hover{color:var(--paper)}
-.gal-stage{flex:1;display:flex;align-items:center;justify-content:center;gap:20px;padding:24px 30px;min-height:0}
-.gal-stage img{max-width:82vw;max-height:74vh;object-fit:contain;border:1px solid var(--rule)}
-.gal-nav{width:46px;height:46px;border:1px solid var(--rule-2);background:transparent;color:var(--paper);cursor:pointer;font-size:20px;flex-shrink:0;transition:.2s}
+.gal-stage{flex:1;position:relative;display:flex;align-items:center;justify-content:center;padding:24px 88px;min-height:0}
+.gal-stage img{max-width:100%;max-height:74vh;object-fit:contain;border:1px solid var(--rule)}
+.gal-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border:1px solid var(--rule-2);background:rgba(16,14,11,.72);color:var(--paper);cursor:pointer;font-size:20px;transition:.2s;z-index:2}
+.gal-nav.prev{left:24px}
+.gal-nav.next{right:24px}
 .gal-nav:hover{background:var(--paper);color:var(--bg)}
 .gal-thumbs{display:flex;gap:8px;padding:16px 30px 22px;overflow-x:auto;border-top:1px solid var(--rule);scrollbar-width:thin}
 .gal-thumbs img{width:80px;height:54px;object-fit:cover;filter:saturate(1);cursor:pointer;border:2px solid transparent;opacity:.5;transition:.2s;flex-shrink:0}
 .gal-thumbs img.on,.gal-thumbs img:hover{opacity:1;border-color:var(--paper)}
-@media(max-width:860px){.gal-stage{padding:14px;gap:8px}.gal-stage img{max-width:76vw;max-height:60vh}.gal-nav{width:38px;height:38px;font-size:16px}.gal-thumbs{padding:12px 14px}.gal-thumbs img{width:60px;height:42px}}
+@media(max-width:860px){.gal-stage{padding:14px 58px}.gal-stage img{max-width:100%;max-height:60vh}.gal-nav{width:38px;height:38px;font-size:16px}.gal-nav.prev{left:10px}.gal-nav.next{right:10px}.gal-thumbs{padding:12px 14px}.gal-thumbs img{width:60px;height:42px}}
 
 /* ============ 视频弹窗 ============ */
 .v-modal{position:fixed;inset:0;z-index:210;background:rgba(0,0,0,.96);display:none;align-items:center;justify-content:center;padding:24px}
@@ -537,13 +539,11 @@ const VIDEOS={
   v_werewolf:{img:'assets/werewolf-cover.jpg',src:'assets/werewolf-trailer.mp4',title:'《Rejected by the Alpha King》预告片',type:'短剧预告',role:'角色设计 / 分镜规划 / AI 视频生成 / 后期剪辑',group:'film'},
   v_qingxian:{img:'assets/qingxian-tianbiao/cover-card.jpg',src:'assets/qingxian-tianbiao/qingxian-tianbiao.mp4',title:'《请先填表》动画短片',type:'AI 短片',role:'创意编剧 / 角色场景设计 / AI 生成 / 后期',group:'film'},
   v_shumao:{img:'assets/shumao-tegong/cover-card.jpg',src:'assets/shumao-tegong/shumao-tegong.mp4',title:'《鼠猫特工》动画短片',type:'AI 短片',role:'角色设计 / 分镜 / AI 视频制作 / 后期',group:'film',feature:true},
-  v_fan:{img:'assets/feed-ecom/cover-card.jpg',src:'assets/feed-ecom/feed-ecom.mp4',title:'桌面制冷小风扇 · AI 信息流',type:'AI 信息流',role:'视觉策划 / AI 视频生成 / 后期剪辑',group:'feed'},
   v_lint:{img:'assets/feed-lintroller/cover-card.jpg',src:'assets/feed-lintroller/feed-lintroller.mp4',title:'粘毛滚轮 · AI 信息流',type:'AI 信息流',role:'场景设计 / AI 视频生成 / 后期剪辑',group:'feed'},
   v_dryer:{img:'assets/feed-hairdryer/cover-card.jpg',src:'assets/feed-hairdryer/feed-hairdryer.mp4',title:'吹风机《吹发的秘密》· AI 信息流',type:'AI 信息流',role:'创意策划 / AI 视频生成 / 配音与后期',group:'feed'},
   v_razor:{img:'assets/feed-razor/cover-card.jpg',src:'assets/feed-razor/feed-razor.mp4',title:'剃须刀 · AI 信息流',type:'AI 信息流',role:'场景设计 / AI 视频生成 / 后期剪辑',group:'feed'},
   v_candleFeed:{img:'assets/feed-candle/cover-card.jpg',src:'assets/feed-candle/feed-candle.mp4',title:'香薰蜡烛 · AI 信息流',type:'AI 信息流',role:'视觉策划 / AI 视频生成 / 后期剪辑',group:'feed'},
   v_cream:{img:'assets/feed-cream/cover-card.jpg',src:'assets/feed-cream/feed-cream.mp4',title:'LUMENE 面霜 · AI 信息流',type:'AI 信息流',role:'视觉策划 / AI 视频生成 / 后期剪辑',group:'feed'},
-  v_dh:{img:'assets/digital-human/cover-card.jpg',src:'assets/digital-human/digital-human.mp4',title:'桌面小风扇 · AI 数字人种草短片',type:'AI 数字人',role:'数字人设计 / 脚本 / AI 视频制作 / 后期',group:'feed'},
   v_shampoo:{img:'assets/shampoo-tvc/cover-card.jpg',src:'assets/shampoo-tvc/shampoo-tvc.mp4',title:'洗发水 · 海外 AI 数字人',type:'AI 数字人',role:'数字人设计 / AI 视频生成 / 后期包装',group:'feed'},
   v_yunyou:{img:'assets/yunyou-xiaohe/yunyou-cover-card.jpg',src:'assets/yunyou-xiaohe/yunyou-showreel.mp4',title:'云游小河 · 文旅 IP 概念片',type:'原创 IP',role:'角色设计 / 世界观设定 / AI 视频制作',group:'ip'}
 };
@@ -597,17 +597,15 @@ function blockLabel(n,title,count){
   grid.appendChild(workCard(VIDEOS.v_candle,'video','v_candle','span3'));
 
   // B. AI 信息流广告 —— 粘毛滚轮/吹风机/剃须刀排在前，三列与宽幅混排
-  grid.appendChild(blockLabel('B','AI 信息流广告',6));
+  grid.appendChild(blockLabel('B','AI 信息流广告',5));
   window.__span='span4';
   ['v_lint','v_dryer','v_razor'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
-  window.__span='span4';
-  ['v_candleFeed','v_cream','v_fan'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
-  // 分组补齐说明：以上 6 件含桌面制冷小风扇，均为 AI 信息流投放素材
-
-  // C. AI 数字人广告 —— 双列
-  grid.appendChild(blockLabel('C','AI 数字人广告',2));
   window.__span='span6';
-  ['v_dh','v_shampoo'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
+  ['v_candleFeed','v_cream'].forEach(id=>grid.appendChild(workCard(VIDEOS[id],'video',id)));
+
+  // C. AI 数字人广告 —— 全幅展示
+  grid.appendChild(blockLabel('C','AI 数字人广告',1));
+  grid.appendChild(workCard(VIDEOS.v_shampoo,'video','v_shampoo','feature'));
 
   // D. 电商产品视觉 —— 方图为主，穿插宽幅与竖幅制造节奏
   grid.appendChild(blockLabel('D','电商产品视觉',6));

@@ -589,11 +589,11 @@ function blockLabel(n,title,count){
 (function renderWorks(){
   const grid=document.getElementById('worksGrid');
 
-  // A. 商业 TVC 广告（第一视觉重点）—— 海之言全幅主打 + 咖啡机/墨镜/蜡烛不对称
+  // A. 商业 TVC 广告（第一视觉重点）—— 咖啡机全幅主打 + 海之言/墨镜/蜡烛不对称
   grid.appendChild(blockLabel('A','商业 TVC 广告',4));
-  grid.appendChild(workCard(VIDEOS.v_haiyanzhi,'video','v_haiyanzhi','feature'));
-  grid.appendChild(workCard(VIDEOS.v_mojing,'video','v_mojing','span6'));
-  grid.appendChild(workCard(VIDEOS.v_coffee,'video','v_coffee','span3'));
+  grid.appendChild(workCard(VIDEOS.v_coffee,'video','v_coffee','feature'));
+  grid.appendChild(workCard(VIDEOS.v_haiyanzhi,'video','v_haiyanzhi','span6'));
+  grid.appendChild(workCard(VIDEOS.v_mojing,'video','v_mojing','span3'));
   grid.appendChild(workCard(VIDEOS.v_candle,'video','v_candle','span3'));
 
   // B. AI 信息流广告 —— 粘毛滚轮/吹风机/剃须刀排在前，三列与宽幅混排
